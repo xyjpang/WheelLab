@@ -2,7 +2,7 @@
   "description": "WheelLab 汽车轮毂试装软件 v2.22.4",
   "compileType": "miniprogram",
   "miniprogramRoot": "miniprogram/",
-  "appid": "touristappid",
+  "appid": "wx311e2c450b8ee8de",
   "projectname": "WheelLab-v2.22.4",
   "setting": {
     "es6": true,
@@ -14,10 +14,25 @@
     "postcss": true,
     "compileHotReLoad": false,
     "ignoreUploadUnusedFiles": false,
-    "ignoreDevUnusedFiles": false
+    "ignoreDevUnusedFiles": false,
+    "compileWorklet": false,
+    "uglifyFileName": false,
+    "uploadWithSourceMap": true,
+    "packNpmManually": false,
+    "packNpmRelationList": [],
+    "localPlugins": false,
+    "disableUseStrict": false,
+    "useCompilerPlugins": false,
+    "condition": false,
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    }
   },
   "packOptions": {
-    "ignore": []
+    "ignore": [],
+    "include": []
   },
   "condition": {
     "miniprogram": {
@@ -48,5 +63,7 @@
         }
       ]
     }
-  }
+  },
+  "simulatorPluginLibVersion": {},
+  "editorSetting": {}
 }

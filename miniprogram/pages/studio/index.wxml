@@ -59,7 +59,7 @@
         <view class="record" wx:for="{{savedList}}" wx:key="id">
           <view class="row">
             <view class="row savedLabel">
-              <view class="thumb mini"><image src="/assets/faces.jpg" class="atlas" style="left:{{item.x}}%;top:{{item.y}}%"/></view>
+              <view class="thumb mini"><image src="/assets/faces.jpg" class="atlas" style="left:{{item.x + '%'}};top:{{item.y + '%'}}"/></view>
               <view class="savedCopy"><view class="savedName">{{item.car}} · {{item.wheel}}</view><view>{{item.paint}}</view><view>{{item.name}}</view><view>{{item.size}} · {{item.stance}}</view></view>
             </view>
             <view class="muted" data-id="{{item.id}}" bindtap="remove">移除</view>
@@ -91,7 +91,7 @@
             <view class="check" wx:if="{{selected===item.id}}">✓</view>
             <view class="swatch" wx:if="{{item.swatch}}" style="background:{{item.swatch}}"></view>
             <view wx:else class="thumb {{item.edge?'compact':''}}">
-              <image class="atlas" src="/assets/faces.jpg" style="left:{{item.x}}%;top:{{item.y}}%"/>
+              <image class="atlas" src="/assets/faces.jpg" style="left:{{item.x + '%'}};top:{{item.y + '%'}}"/>
             </view>
             <view class="brand">{{item.meta}}</view>
             <view class="tileName">{{item.label}}</view>
