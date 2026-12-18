@@ -1,0 +1,52 @@
+{
+  "description": "WheelLab 汽车轮毂试装软件 v2.22.4",
+  "compileType": "miniprogram",
+  "miniprogramRoot": "miniprogram/",
+  "appid": "touristappid",
+  "projectname": "WheelLab-v2.22.4",
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "minified": true,
+    "minifyWXSS": true,
+    "minifyWXML": true,
+    "urlCheck": true,
+    "postcss": true,
+    "compileHotReLoad": false,
+    "ignoreUploadUnusedFiles": false,
+    "ignoreDevUnusedFiles": false
+  },
+  "packOptions": {
+    "ignore": []
+  },
+  "condition": {
+    "miniprogram": {
+      "list": [
+        {
+          "name": "G87 · WF R.2-FG",
+          "query": "s=g87-53-0-0-19-20-0",
+          "pathName": "pages/studio/index",
+          "scene": 1001
+        },
+        {
+          "name": "G80 · BMW 825 M",
+          "query": "s=g80-825-0-0-19-20-0",
+          "pathName": "pages/studio/index",
+          "scene": 1001
+        },
+        {
+          "name": "F87 · BBS LM-R",
+          "query": "s=f87-0-4-0-19-19-10",
+          "pathName": "pages/studio/index",
+          "scene": 1001
+        },
+        {
+          "name": "981 Cayman · 前轮",
+          "query": "s=cayman-396-0-1-18-18-0&v=front",
+          "pathName": "pages/studio/index",
+          "scene": 1001
+        }
+      ]
+    }
+  }
+}

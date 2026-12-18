@@ -1,0 +1,1673 @@
+{
+  "0:0": {
+    "wheel": "BBS LM-R",
+    "finish": "钻石银 / 银色切削边",
+    "source": "BBS 产品资料",
+    "product": "https://bbs-japan.co.jp/products/633/",
+    "reference": "https://bbs-japan.co.jp/wp-content/uploads/2016/09/01_lm-r_320.jpg"
+  },
+  "0:1": {
+    "wheel": "BBS LM-R",
+    "finish": "钻石黑 / 银色切削边",
+    "source": "BBS 产品资料",
+    "product": "https://bbs-japan.co.jp/products/633/",
+    "reference": "https://bbs-japan.co.jp/wp-content/uploads/2016/09/LM-R_DBSLD_R_%E7%99%BD_%E6%AD%A3%E6%96%B9%E5%BD%A2-7.jpg"
+  },
+  "0:2": {
+    "wheel": "BBS LM-R",
+    "finish": "钻石银 / 黑亮切削边",
+    "source": "BBS 产品资料",
+    "product": "https://bbs-japan.co.jp/products/633/",
+    "reference": "https://bbs-japan.co.jp/wp-content/uploads/2016/09/LM-R_DSBKBD_R_%E7%99%BD_%E6%AD%A3%E6%96%B9%E5%BD%A2-%E3%82%B3%E3%83%94%E3%83%BC-1.jpg"
+  },
+  "0:3": {
+    "wheel": "BBS LM-R",
+    "finish": "钻石黑 / 黑亮切削边",
+    "source": "BBS 产品资料",
+    "product": "https://bbs-japan.co.jp/products/633/",
+    "reference": "https://bbs-japan.co.jp/wp-content/uploads/2016/09/LM-R_DBBKBD_R_%E7%99%BD_%E6%AD%A3%E6%96%B9%E5%BD%A2-%E3%82%B3%E3%83%94%E3%83%BC-4.jpg"
+  },
+  "0:4": {
+    "wheel": "BBS LM-R",
+    "finish": "金色 / 银色切削边",
+    "source": "Wheel Specialists",
+    "product": "https://bbs-japan.co.jp/products/633/",
+    "reference": "https://www.wheelspecialists.com/wheel/detail/12561/1/bbs-lm-r-gloss-gold-black-barrel-w-polished-lip"
+  },
+  "0:5": {
+    "wheel": "BBS LM-R",
+    "finish": "金色 / 黑亮切削边",
+    "source": "Wheel Specialists",
+    "product": "https://bbs-japan.co.jp/products/633/",
+    "reference": "https://www.wheelspecialists.com/wheel/detail/12561/1/bbs-lm-r-gloss-gold-black-barrel-w-polished-lip"
+  },
+  "0:6": {
+    "wheel": "BBS LM-R",
+    "finish": "哑光枪灰 / 银色切削边",
+    "source": "Craft",
+    "product": "https://bbs-japan.co.jp/products/633/",
+    "reference": "https://www.craft-web.co.jp/blogs/hamamatsu/20lm-r/"
+  },
+  "0:7": {
+    "wheel": "BBS LM-R",
+    "finish": "哑光枪灰 / 黑亮切削边",
+    "source": "Craft",
+    "product": "https://bbs-japan.co.jp/products/633/",
+    "reference": "https://www.craft-web.co.jp/blogs/hamamatsu/20lm-r/"
+  },
+  "1:0": {
+    "wheel": "ADVAN GT BEYOND",
+    "finish": "赛车铜棕",
+    "source": "System Motorsports",
+    "product": "https://yokohamawheel.jp/brand/advan_gt/index_euro_beyond.html",
+    "reference": "https://yokohamawheel.jp/brand/images/wheel_gt_beyond_rcb.png",
+    "face": "https://www.systemmotorsports.com/cdn/shop/products/49820153947_eb6d5272ec_k_739144f7-e745-4191-83f5-0144b664593e.jpg?v=1648247007"
+  },
+  "1:1": {
+    "wheel": "ADVAN GT BEYOND",
+    "finish": "切削铂金黑",
+    "source": "System Motorsports",
+    "product": "https://yokohamawheel.jp/brand/advan_gt/index_euro_beyond.html",
+    "reference": "https://yokohamawheel.jp/brand/images/wheel_gt_beyond_mpb_19inch.png",
+    "face": "https://www.systemmotorsports.com/cdn/shop/products/49820153947_eb6d5272ec_k_739144f7-e745-4191-83f5-0144b664593e.jpg?v=1648247007"
+  },
+  "1:2": {
+    "wheel": "ADVAN GT BEYOND",
+    "finish": "赛车钛黑",
+    "source": "System Motorsports",
+    "product": "https://yokohamawheel.jp/brand/advan_gt/index_euro_beyond.html",
+    "reference": "https://yokohamawheel.jp/brand/images/wheel_gt_beyond_tbk.png",
+    "face": "https://www.systemmotorsports.com/cdn/shop/files/49785929308_540e29d511_k_5a0be915-492f-43eb-b6fa-404fb95c2a5a.jpg?v=1711408313"
+  },
+  "1:3": {
+    "wheel": "ADVAN GT BEYOND",
+    "finish": "赛车金属沙",
+    "source": "System Motorsports",
+    "product": "https://yokohamawheel.jp/brand/advan_gt/index_euro_beyond.html",
+    "reference": "https://yokohamawheel.jp/brand/images/wheel_gt_beyond_rsm.png",
+    "face": "https://www.systemmotorsports.com/cdn/shop/products/49820153947_eb6d5272ec_k_739144f7-e745-4191-83f5-0144b664593e.jpg?v=1648247007"
+  },
+  "1:4": {
+    "wheel": "ADVAN GT BEYOND",
+    "finish": "赛车白",
+    "source": "System Motorsports",
+    "product": "https://yokohamawheel.jp/brand/advan_gt/index_euro_beyond.html",
+    "reference": "https://yokohamawheel.jp/brand/images/wheel_gt_beyond_rww.png",
+    "face": "https://www.systemmotorsports.com/cdn/shop/products/49820153947_eb6d5272ec_k_739144f7-e745-4191-83f5-0144b664593e.jpg?v=1648247007"
+  },
+  "1:5": {
+    "wheel": "ADVAN GT BEYOND",
+    "finish": "切削高亮黑",
+    "source": "System Motorsports",
+    "product": "https://yokohamawheel.jp/brand/advan_gt/index_euro_beyond.html",
+    "reference": "https://yokohamawheel.jp/brand/images/wheel_gt_beyond_mhb.png",
+    "face": "https://www.systemmotorsports.com/cdn/shop/products/49820153947_eb6d5272ec_k_739144f7-e745-4191-83f5-0144b664593e.jpg?v=1648247007"
+  },
+  "2:0": {
+    "wheel": "BBS FI-R Evo",
+    "finish": "钻石黑",
+    "source": "タイヤ館 多摩センター",
+    "product": "https://bbs-japan.co.jp/en/products/2178/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2024/03/DB_R.jpg",
+    "face": "https://www.taiyakan.co.jp/shop/uploads/BPAnG2RgCAA"
+  },
+  "2:1": {
+    "wheel": "BBS FI-R Evo",
+    "finish": "黄水晶金",
+    "source": "タイヤ館 多摩センター",
+    "product": "https://bbs-japan.co.jp/en/products/2178/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2024/03/CG_R.jpg",
+    "face": "https://www.cockpit.co.jp/shop/uploads/BLvWB1nABAA"
+  },
+  "2:2": {
+    "wheel": "BBS FI-R Evo",
+    "finish": "钻石银",
+    "source": "タイヤ館 多摩センター",
+    "product": "https://bbs-japan.co.jp/en/products/2178/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2024/03/DS_R.jpg",
+    "face": "https://www.taiyakan.co.jp/shop/uploads/BPAnG2RgCAA"
+  },
+  "2:3": {
+    "wheel": "BBS FI-R Evo",
+    "finish": "哑光黑",
+    "source": "タイヤ館 多摩センター",
+    "product": "https://bbs-japan.co.jp/en/products/2178/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2024/03/MB_R.jpg",
+    "face": "https://www.taiyakan.co.jp/shop/uploads/BPAnG2RgCAA"
+  },
+  "11:0": {
+    "wheel": "APEX VS-5RS",
+    "finish": "炭灰",
+    "source": "APEX",
+    "product": "https://apexwheels.com/gallery/bmw/m2/g87/page-3",
+    "reference": "https://cdn.sanity.io/images/c8ihu5xk/production/c2a83234a76aa344d992ab259942f62ccb318ffd-2000x2000.png",
+    "face": "https://cdn.sanity.io/images/c8ihu5xk/production/181b98baa19831488591103d94fa19704d3b5792-4000x2667.jpg"
+  },
+  "11:1": {
+    "wheel": "APEX VS-5RS",
+    "finish": "拉丝银",
+    "source": "APEX",
+    "product": "https://apexwheels.com/gallery/bmw/m2/g87/page-3",
+    "reference": "https://cdn.sanity.io/images/c8ihu5xk/production/590db005589b450b91de25c5aec02b68b86c1319-2000x2000.png?auto=format&q=80",
+    "face": "https://cdn.sanity.io/images/c8ihu5xk/production/181b98baa19831488591103d94fa19704d3b5792-4000x2667.jpg"
+  },
+  "11:2": {
+    "wheel": "APEX VS-5RS",
+    "finish": "缎面古铜",
+    "source": "Beefcake",
+    "product": "https://apexwheels.com/gallery/bmw/m2/g87/page-3",
+    "reference": "https://cdn11.bigcommerce.com/s-boik6qqwac/images/stencil/1280x1280/products/424141/1143587/e11155e5f7edaffd373e9e3ddb3b1583717544fe-2000x2000__55681.1782940244.png?c=2",
+    "face": "https://cdn.sanity.io/images/c8ihu5xk/production/181b98baa19831488591103d94fa19704d3b5792-4000x2667.jpg"
+  },
+  "11:3": {
+    "wheel": "APEX VS-5RS",
+    "finish": "赛车金",
+    "source": "Beefcake",
+    "product": "https://apexwheels.com/gallery/bmw/m2/g87/page-3",
+    "reference": "https://cdn11.bigcommerce.com/s-boik6qqwac/images/stencil/1280x1280/products/423914/1143360/ed908536e0cdbcae423eb6b39d11a631a79c7977-2000x2000__44833.1782940093.png?c=2",
+    "face": "https://cdn.sanity.io/images/c8ihu5xk/production/181b98baa19831488591103d94fa19704d3b5792-4000x2667.jpg"
+  },
+  "11:4": {
+    "wheel": "APEX VS-5RS",
+    "finish": "缎面黑",
+    "source": "APEX",
+    "product": "https://apexwheels.com/gallery/bmw/m2/g87/page-3",
+    "reference": "https://cdn.sanity.io/images/c8ihu5xk/production/eaccf4792f2eaf590dc7169264809cd267ec6b73-2000x2000.png?auto=format&q=80",
+    "face": "https://cdn.sanity.io/images/c8ihu5xk/production/181b98baa19831488591103d94fa19704d3b5792-4000x2667.jpg"
+  },
+  "3:0": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "阳极古铜",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/19inch_BR.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:1": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "钻石深枪灰",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/1895_MM.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:2": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "亮面金属铜",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGAS-plus_OP2_SZ_003.webp",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:3": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "疾速白",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGA-S-plus_1810-35_DW.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:4": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "哑光黑",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGA-S-plus_18105-15_MB.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:5": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "正红",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGAS-plus_OP2_RE_003.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:6": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "钻石黑",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGAS-plus_OP2_DB_003.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:7": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "镁蓝",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGA-S-plus_1910-34_BL.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:8": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "亮黑",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGA-S-plus_1895-43_BK.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:9": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "哑光枪铜",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGAS-plus_OP2_MZ_003.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:10": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "哑光蓝枪灰",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGAS-plus_OP2_GB_003.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:11": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "枪灰",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGAS-plus_OP2_GM_003.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:12": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "亮金",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGAS-plus_OP2_GO_003.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:13": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "钻石银",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGA-S-plus_1790-22_DS.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:14": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "深枪灰",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGAS-plus_OP2_DG_003.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:15": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "极光蓝",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGAS-plus_OP2_HL_003.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:16": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "赛车绿",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGA-S-plus_1790-22_IG.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:17": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "金属红",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGAS-plus_OP2_MR_003.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:18": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "高亮金属银",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGAS-plus_OP2_SI_003.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "3:19": {
+    "wheel": "RAYS TE37 SAGA S-plus",
+    "finish": "高亮金属黑",
+    "source": "System Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/120",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGAS-plus_OP2_HM_003.jpg",
+    "face": "https://cdn.shopify.com/s/files/1/1679/8489/products/50755264791_93be650975_h_1024x1024.jpg?v=1640982684"
+  },
+  "4:0": {
+    "wheel": "BBS LM",
+    "finish": "金色 / 银色切削边",
+    "source": "WheelWiz",
+    "product": "https://bbs-japan.co.jp/en/products/1142/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/01_lm086_gp320.jpg",
+    "face": "https://wheelwiz.ca/cdn/shop/files/public_9540e3ade75a4fbdb3c36715250e88aa_caa05176-8c21-4c8d-ba74-2ff33be0cd07_5000x.png?v=1772559997"
+  },
+  "4:1": {
+    "wheel": "BBS LM",
+    "finish": "钻石银 / 银色切削边",
+    "source": "WheelWiz",
+    "product": "https://bbs-japan.co.jp/en/products/1142/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/02_lm081_dskp320.jpg",
+    "face": "https://wheelwiz.ca/cdn/shop/files/public_9540e3ade75a4fbdb3c36715250e88aa_caa05176-8c21-4c8d-ba74-2ff33be0cd07_5000x.png?v=1772559997"
+  },
+  "4:2": {
+    "wheel": "BBS LM",
+    "finish": "钻石黑 / 银色切削边",
+    "source": "WheelWiz",
+    "product": "https://bbs-japan.co.jp/en/products/1142/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/LM_DBSLD_R_%E7%99%BD_%E6%AD%A3%E6%96%B9%E5%BD%A2WEB.jpg",
+    "face": "https://wheelwiz.ca/cdn/shop/files/public_9540e3ade75a4fbdb3c36715250e88aa_caa05176-8c21-4c8d-ba74-2ff33be0cd07_5000x.png?v=1772559997"
+  },
+  "4:3": {
+    "wheel": "BBS LM",
+    "finish": "哑光金 / 银色切削边",
+    "source": "WheelWiz",
+    "product": "https://bbs-japan.co.jp/en/products/1142/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/LM_MGLSLD_320_320.jpg",
+    "face": "https://wheelwiz.ca/cdn/shop/files/public_9540e3ade75a4fbdb3c36715250e88aa_caa05176-8c21-4c8d-ba74-2ff33be0cd07_5000x.png?v=1772559997"
+  },
+  "4:4": {
+    "wheel": "BBS LM",
+    "finish": "金色 / 黑亮切削边",
+    "source": "WheelWiz",
+    "product": "https://bbs-japan.co.jp/en/products/1142/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/LM_GLBKBD_R_%E7%99%BD_%E6%AD%A3%E6%96%B9%E5%BD%A2-%E3%82%B3%E3%83%94%E3%83%BC.jpg",
+    "face": "https://wheelwiz.ca/cdn/shop/files/public_9540e3ade75a4fbdb3c36715250e88aa_caa05176-8c21-4c8d-ba74-2ff33be0cd07_5000x.png?v=1772559997"
+  },
+  "4:5": {
+    "wheel": "BBS LM",
+    "finish": "钻石银 / 黑亮切削边",
+    "source": "WheelWiz",
+    "product": "https://bbs-japan.co.jp/en/products/1142/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/LM_DSBKBD_R_%E7%99%BD_%E6%AD%A3%E6%96%B9%E5%BD%A2-%E3%82%B3%E3%83%94%E3%83%BC.jpg",
+    "face": "https://wheelwiz.ca/cdn/shop/files/public_9540e3ade75a4fbdb3c36715250e88aa_caa05176-8c21-4c8d-ba74-2ff33be0cd07_5000x.png?v=1772559997"
+  },
+  "4:6": {
+    "wheel": "BBS LM",
+    "finish": "钻石黑 / 黑亮切削边",
+    "source": "WheelWiz",
+    "product": "https://bbs-japan.co.jp/en/products/1142/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/LM_DBBKBD_R_%E7%99%BD_%E6%AD%A3%E6%96%B9%E5%BD%A2-%E3%82%B3%E3%83%94%E3%83%BC-3.jpg",
+    "face": "https://wheelwiz.ca/cdn/shop/files/public_9540e3ade75a4fbdb3c36715250e88aa_caa05176-8c21-4c8d-ba74-2ff33be0cd07_5000x.png?v=1772559997"
+  },
+  "4:7": {
+    "wheel": "BBS LM",
+    "finish": "哑光金 / 黑亮切削边",
+    "source": "WheelWiz",
+    "product": "https://bbs-japan.co.jp/en/products/1142/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/LM_MGLBKBD_320_320.jpg",
+    "face": "https://wheelwiz.ca/cdn/shop/files/public_9540e3ade75a4fbdb3c36715250e88aa_caa05176-8c21-4c8d-ba74-2ff33be0cd07_5000x.png?v=1772559997"
+  },
+  "10:0": {
+    "wheel": "ADVAN GT Premium",
+    "finish": "切削高亮黑",
+    "source": "ABAutoworks",
+    "product": "https://yokohamawheel.jp/brand/advan_gt/index_jpn_pre.html",
+    "reference": "https://yokohamawheel.jp/brand/images/wheel_gt_mhbp.png",
+    "face": "https://abautoworks.com/cdn/shop/files/AD-GTP-RGP_a6c115d4-6a74-48cb-9b1f-fa446ec266fb_1600x.jpg?v=1698352383"
+  },
+  "10:1": {
+    "wheel": "ADVAN GT Premium",
+    "finish": "切削铂金黑",
+    "source": "ABAutoworks",
+    "product": "https://yokohamawheel.jp/brand/advan_gt/index_euro_pre.html",
+    "reference": "https://yokohamawheel.jp/brand/images/wheel_GTpre_MPBP.png",
+    "face": "https://abautoworks.com/cdn/shop/files/AD-GTP-RGP_a6c115d4-6a74-48cb-9b1f-fa446ec266fb_1600x.jpg?v=1698352383"
+  },
+  "10:2": {
+    "wheel": "ADVAN GT Premium",
+    "finish": "赛车亮黑",
+    "source": "ABAutoworks",
+    "product": "https://yokohamawheel.jp/brand/advan_gt/index_euro_pre.html",
+    "reference": "https://yokohamawheel.jp/brand/images/wheel_gtpre_rgb.png",
+    "face": "https://abautoworks.com/cdn/shop/files/AD-GTP-GBP_4b743127-6315-4f31-9e1b-abbf75454d8a_1600x.jpg?v=1698352334"
+  },
+  "10:3": {
+    "wheel": "ADVAN GT Premium",
+    "finish": "赛车钛蓝",
+    "source": "ABAutoworks",
+    "product": "https://yokohamawheel.jp/brand/advan_gt/index_euro_pre.html",
+    "reference": "https://yokohamawheel.jp/brand/images/wheel_gt_tbp.png",
+    "face": "https://abautoworks.com/cdn/shop/files/advangtpremium_blue_1600x.jpg?v=1698352378"
+  },
+  "10:4": {
+    "wheel": "ADVAN GT Premium",
+    "finish": "金属深古铜",
+    "source": "ABAutoworks",
+    "product": "https://yokohamawheel.jp/brand/advan_gt/index_euro_pre.html",
+    "reference": "https://yokohamawheel.jp/brand/images/wheel_gt_dbp.png",
+    "face": "https://abautoworks.com/cdn/shop/files/AD-GTP-RGP_a6c115d4-6a74-48cb-9b1f-fa446ec266fb_1600x.jpg?v=1698352383"
+  },
+  "10:5": {
+    "wheel": "ADVAN GT Premium",
+    "finish": "金属赛车金",
+    "source": "ABAutoworks",
+    "product": "https://yokohamawheel.jp/brand/advan_gt/index_jpn_pre.html",
+    "reference": "https://yokohamawheel.jp/brand/images/wheel_gtpre_rgm.png",
+    "face": "https://abautoworks.com/cdn/shop/files/AD-GTP-RGP_a6c115d4-6a74-48cb-9b1f-fa446ec266fb_1600x.jpg?v=1698352383"
+  },
+  "10:6": {
+    "wheel": "ADVAN GT Premium",
+    "finish": "赛车白",
+    "source": "TFS Wheels",
+    "product": "https://yokohamawheel.jp/brand/advan_gt/index_euro_pre.html",
+    "reference": "https://tfswheels.com/cdn/shop/files/advan-racing-gt-premium-racing-white.jpg?v=1774253486&width=1200",
+    "face": "https://abautoworks.com/cdn/shop/files/AD-GTP-RGP_a6c115d4-6a74-48cb-9b1f-fa446ec266fb_1600x.jpg?v=1698352383"
+  },
+  "5:0": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "钻石深枪灰",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/CE28N-plus_199536_MM_003.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:1": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "阳极古铜",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/CE28N-plus_199536_BR_003.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:2": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "亮面金属铜",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/CE28N-plus_199536_SZ_003.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:3": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "疾速白",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/CE28Nplus_1895_DW.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:4": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "哑光黑",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/CE28Nplus_1895_MB.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:5": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "正红",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/CE28Nplus_1895_RE.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:6": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "钻石黑",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://rayswheels.co.jp/lacne/news/upload/wheel/CE28Nplus_1895_DB.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:7": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "镁蓝",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/CE28Nplus_1895_BL.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:8": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "亮黑",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/CE28Nplus_1895_BK.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:9": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "哑光枪铜",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/CE28Nplus_1895_BB.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:10": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "哑光蓝枪灰",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/CE28Nplus_1895_GB.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:11": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "枪灰",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/CE28Nplus_1895_GM.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:12": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "亮金",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/CE28Nplus_1895_GO.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:13": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "钻石银",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/CE28Nplus_1895_DS.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:14": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "深枪灰",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/CE28Nplus_1895_DG.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:15": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "极光蓝",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://rayswheels.co.jp/lacne/news/upload/wheel/CE28Nplus_1895_HL.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:16": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "赛车绿",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/CE28Nplus_1895_IG.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:17": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "金属红",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGAS-plus_OP2_MR_003.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:18": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "高亮金属银",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGAS-plus_OP2_SI_003.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "5:19": {
+    "wheel": "RAYS CE28N-plus",
+    "finish": "高亮金属黑",
+    "source": "MartiniWorks",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/300",
+    "reference": "https://www.rayswheels.co.jp/lacne/news/upload/wheel/TE37SAGAS-plus_OP2_HM_003.jpg",
+    "face": "https://martiniworks.s3-accelerate.amazonaws.com/2024/07/Volk-CE28N-Plus-18x9.5-_38-5x120-Blast-Bronze-1.jpg"
+  },
+  "9:0": {
+    "wheel": "BBS RI-D",
+    "finish": "钻石金",
+    "source": "Cockpit Morioka",
+    "product": "https://bbs-japan.co.jp/en/products/1108/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/RID_DG_R.jpg",
+    "face": "https://www.cockpit.co.jp/shop/uploads/BHiGlACAA"
+  },
+  "9:1": {
+    "wheel": "BBS RI-D",
+    "finish": "钻石银",
+    "source": "Cockpit Morioka",
+    "product": "https://bbs-japan.co.jp/en/products/1108/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/RI-D_c01.jpg",
+    "face": "https://ind-distribution.com/cdn/shop/files/bbs-g8x-m2-m3-m4-ri-d-20-inch-wheel-set-diamond-silver-white-background-6.jpg?v=1773088110&width=1024"
+  },
+  "9:2": {
+    "wheel": "BBS RI-D",
+    "finish": "钻石黑",
+    "source": "Cockpit Morioka",
+    "product": "https://bbs-japan.co.jp/en/products/1108/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/RI-D_c02.jpg",
+    "face": "https://www.cockpit.co.jp/shop/uploads/BHiGlACAA"
+  },
+  "9:3": {
+    "wheel": "BBS RI-D",
+    "finish": "哑光黑",
+    "source": "Cockpit Morioka",
+    "product": "https://bbs-japan.co.jp/en/products/1108/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/RI-D_c03.jpg",
+    "face": "https://www.cockpit.co.jp/shop/uploads/BHiGlACAA"
+  },
+  "8:0": {
+    "wheel": "WORK MEISTER S1 3P",
+    "finish": "亮银",
+    "source": "WORK",
+    "product": "https://www.work-wheels.co.jp/en/search/detail/57/",
+    "reference": "https://www.work-wheels.co.jp/img_save/main/6437a4037e773.jpg",
+    "face": "https://www.work-wheels.co.jp/img_save/main/6437a38b314e0.jpg"
+  },
+  "8:1": {
+    "wheel": "WORK MEISTER S1 3P",
+    "finish": "纯白",
+    "source": "WORK",
+    "product": "https://www.work-wheels.co.jp/en/search/detail/57/",
+    "reference": "https://www.work-wheels.co.jp/img_save/main/6437a38b314e0.jpg",
+    "face": "https://www.work-wheels.co.jp/img_save/main/6437a38b314e0.jpg"
+  },
+  "8:2": {
+    "wheel": "WORK MEISTER S1 3P",
+    "finish": "钛金",
+    "source": "WORK",
+    "product": "https://www.work-wheels.co.jp/en/search/detail/57/",
+    "reference": "https://www.work-wheels.co.jp/img_save/main/6437a5002a213.jpg",
+    "face": "https://www.work-wheels.co.jp/img_save/main/6437a38b314e0.jpg"
+  },
+  "8:3": {
+    "wheel": "WORK MEISTER S1 3P",
+    "finish": "黑色",
+    "source": "WORK",
+    "product": "https://www.work-wheels.co.jp/en/search/detail/57/",
+    "reference": "https://www.work-wheels.co.jp/img_save/main/5745490762fda.jpg"
+  },
+  "8:4": {
+    "wheel": "WORK MEISTER S1 3P",
+    "finish": "镜面抛光",
+    "source": "WORK",
+    "product": "https://www.work-wheels.co.jp/en/search/detail/57/",
+    "reference": "https://www.work-wheels.co.jp/img_save/main/6437a44e4dea7.jpg",
+    "face": "https://www.work-wheels.co.jp/img_save/main/6437a38b314e0.jpg"
+  },
+  "7:0": {
+    "wheel": "OZ Racing Superturismo LM",
+    "finish": "哑光石墨灰",
+    "source": "OZ Racing 产品资料",
+    "product": "https://www.ozracing.com/jp/wheels/oz-racing/sport/superturismo-lm",
+    "reference": "https://www.ozracing.com/images/products/wheels/superturismo-lm/matt-graphite/01_superturismo-lm-matt-graphite-jpg%201000x750.jpg"
+  },
+  "7:1": {
+    "wheel": "OZ Racing Superturismo LM",
+    "finish": "哑光赛车银",
+    "source": "OZ Racing 产品资料",
+    "product": "https://www.ozracing.com/jp/wheels/oz-racing/sport/superturismo-lm",
+    "reference": "https://www.ozracing.com/images/products/wheels/superturismo-lm/matt-race-silver/01_superturismo-lm-matt-race-silver-jpg%201000x750-2.jpg"
+  },
+  "7:2": {
+    "wheel": "OZ Racing Superturismo LM",
+    "finish": "哑光黑",
+    "source": "OZ Racing 产品资料",
+    "product": "https://www.ozracing.com/jp/wheels/oz-racing/sport/superturismo-lm",
+    "reference": "https://www.ozracing.com/images/products/wheels/superturismo-lm/matt-black/01_superturismo-lm-matt-black-jpg%201000x750.jpg"
+  },
+  "12:0": {
+    "wheel": "BBS RI-A",
+    "finish": "哑光古铜",
+    "source": "Yahoo! JAPAN",
+    "product": "https://bbs-japan.co.jp/en/products/1135/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/RIA_MBZ%EF%BC%88WEB320%EF%BC%89.jpg",
+    "face": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0107/user/eb6fd82a5aba756994632bccf87cb5eea49d881712b8c4201029026144af6b77/i-img1197x1200-1751325495465743f1yctr31.jpg"
+  },
+  "12:1": {
+    "wheel": "BBS RI-A",
+    "finish": "哑光灰",
+    "source": "Yahoo! JAPAN",
+    "product": "https://bbs-japan.co.jp/en/products/1135/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/RIA_MGR.jpg",
+    "face": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0107/user/eb6fd82a5aba756994632bccf87cb5eea49d881712b8c4201029026144af6b77/i-img1197x1200-1751325495465743f1yctr31.jpg"
+  },
+  "12:2": {
+    "wheel": "BBS RI-A",
+    "finish": "金色",
+    "source": "Yahoo! JAPAN",
+    "product": "https://bbs-japan.co.jp/en/products/1135/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/003_ria_gl_320.jpg",
+    "face": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0107/user/eb6fd82a5aba756994632bccf87cb5eea49d881712b8c4201029026144af6b77/i-img1197x1200-1751325495465743f1yctr31.jpg"
+  },
+  "12:3": {
+    "wheel": "BBS RI-A",
+    "finish": "钻石银",
+    "source": "Yahoo! JAPAN",
+    "product": "https://bbs-japan.co.jp/en/products/1135/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/RIA_DS.jpg",
+    "face": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0107/user/eb6fd82a5aba756994632bccf87cb5eea49d881712b8c4201029026144af6b77/i-img1197x1200-1751325495465743f1yctr31.jpg"
+  },
+  "12:4": {
+    "wheel": "BBS RI-A",
+    "finish": "钻石黑",
+    "source": "Yahoo! JAPAN",
+    "product": "https://bbs-japan.co.jp/en/products/1135/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/002_ria_db_320.jpg",
+    "face": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0107/user/eb6fd82a5aba756994632bccf87cb5eea49d881712b8c4201029026144af6b77/i-img1197x1200-1751325495465743f1yctr31.jpg"
+  },
+  "20:0": {
+    "wheel": "RAYS G025",
+    "finish": "哑光枪黑",
+    "source": "Milky Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/112",
+    "reference": "https://milkymotorsports.com/cdn/shop/products/49999720221_57931e9d25_o_a29f427d-f3c1-4f7d-b7f3-db938b6338e9.jpg?v=1694932025",
+    "face": "https://milkymotorsports.com/cdn/shop/products/49999720221_57931e9d25_o_a29f427d-f3c1-4f7d-b7f3-db938b6338e9.jpg?v=1694932025"
+  },
+  "20:1": {
+    "wheel": "RAYS G025",
+    "finish": "亮黑金属色",
+    "source": "Milky Motorsports",
+    "product": "https://www.rayswheels.co.jp/en/products/brand/detail/112",
+    "reference": "https://milkymotorsports.com/cdn/shop/products/49995371072_8d3d59b35a_o_401982d4-4ba1-4371-80d3-35d1f047836e.jpg?v=1694931964",
+    "face": "https://milkymotorsports.com/cdn/shop/products/49995371072_8d3d59b35a_o_401982d4-4ba1-4371-80d3-35d1f047836e.jpg?v=1694931964"
+  },
+  "21:0": {
+    "wheel": "BBS FL",
+    "finish": "哑光乌木黑",
+    "source": "driver",
+    "product": "https://bbs-japan.co.jp/en/products/2332/",
+    "reference": "https://images.driver-web.jp/articles/40000/40985/wysiwyg/7c2bbeae97363126da3e71f2c7112c5e.jpg",
+    "face": "https://images.driver-web.jp/articles/40000/40985/wysiwyg/7c2bbeae97363126da3e71f2c7112c5e.jpg"
+  },
+  "21:1": {
+    "wheel": "BBS FL",
+    "finish": "月光棕",
+    "source": "driver",
+    "product": "https://bbs-japan.co.jp/en/products/2332/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2025/03/SNB.jpg",
+    "face": "https://images.driver-web.jp/articles/40000/40985/wysiwyg/7c2bbeae97363126da3e71f2c7112c5e.jpg"
+  },
+  "22:0": {
+    "wheel": "BBS RZ-D",
+    "finish": "钻石银",
+    "source": "タイヤ館",
+    "product": "https://bbs-japan.co.jp/en/products/1126/",
+    "reference": "https://www.taiyakan.co.jp/shop/uploads/B2rygQCAA",
+    "face": "https://www.taiyakan.co.jp/shop/uploads/B2rygQCAA"
+  },
+  "22:1": {
+    "wheel": "BBS RZ-D",
+    "finish": "钻石黑",
+    "source": "タイヤ館",
+    "product": "https://bbs-japan.co.jp/en/products/1126/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/002_rzd_dbk_r_320.jpg",
+    "face": "https://www.taiyakan.co.jp/shop/uploads/B2rygQCAA"
+  },
+  "23:0": {
+    "wheel": "BBS FI-R",
+    "finish": "铂金银",
+    "source": "BBS",
+    "product": "https://bbs-japan.co.jp/en/products/1507/",
+    "reference": "https://cdn.bbs.com/121/assets/images/products/FI-R/colorsGallery/2048px/FI-R163_PlatinumSilver_Front_001.jpg",
+    "face": "https://cdn.bbs.com/121/assets/images/products/FI-R/colorsGallery/2048px/FI-R163_PlatinumSilver_Front_001.jpg"
+  },
+  "23:1": {
+    "wheel": "BBS FI-R",
+    "finish": "钻石黑",
+    "source": "BBS",
+    "product": "https://bbs-japan.co.jp/en/products/1507/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2017/07/FIR_DB.jpg",
+    "face": "https://cdn.bbs.com/121/assets/images/products/FI-R/colorsGallery/2048px/FI-R163_PlatinumSilver_Front_001.jpg"
+  },
+  "23:2": {
+    "wheel": "BBS FI-R",
+    "finish": "哑光古铜",
+    "source": "BBS",
+    "product": "https://bbs-japan.co.jp/en/products/1507/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2017/07/FIR_MBZ_web.jpg",
+    "face": "https://cdn.bbs.com/121/assets/images/products/FI-R/colorsGallery/2048px/FI-R163_PlatinumSilver_Front_001.jpg"
+  },
+  "23:3": {
+    "wheel": "BBS FI-R",
+    "finish": "哑光黑",
+    "source": "BBS",
+    "product": "https://bbs-japan.co.jp/en/products/1507/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2017/07/FIR_MB_R_%E7%99%BD_%E6%AD%A3%E6%96%B9%E5%BD%A2.jpg",
+    "face": "https://cdn.bbs.com/121/assets/images/products/FI-R/colorsGallery/2048px/FI-R163_PlatinumSilver_Front_001.jpg"
+  },
+  "24:0": {
+    "wheel": "BBS SUPER-RS",
+    "finish": "银色 / 银色切削边",
+    "source": "BBS",
+    "product": "https://bbs-japan.co.jp/en/products/1296/",
+    "reference": "https://cdn.bbs.com/45/assets/images/products/SUPER-RS/colorsGallery/2048px/RS564_Brilliant_Silver_Front.jpg",
+    "face": "https://cdn.bbs.com/45/assets/images/products/SUPER-RS/colorsGallery/2048px/RS564_Brilliant_Silver_Front.jpg"
+  },
+  "24:1": {
+    "wheel": "BBS SUPER-RS",
+    "finish": "金色 / 银色切削边",
+    "source": "BBS",
+    "product": "https://bbs-japan.co.jp/en/products/1296/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/SRS_GLSLD_WEB.jpg",
+    "face": "https://cdn.bbs.com/45/assets/images/products/SUPER-RS/colorsGallery/2048px/RS564_Brilliant_Silver_Front.jpg"
+  },
+  "25:0": {
+    "wheel": "BBS RI-S",
+    "finish": "钻石黑 / 银色切削边",
+    "source": "タイヤ館",
+    "product": "https://bbs-japan.co.jp/en/products/1428/",
+    "reference": "https://www.taiyakan.co.jp/shop/uploads/BiQEggBAA",
+    "face": "https://www.taiyakan.co.jp/shop/uploads/BiQEggBAA"
+  },
+  "25:1": {
+    "wheel": "BBS RI-S",
+    "finish": "哑光黑 / 银色切削边",
+    "source": "タイヤ館",
+    "product": "https://bbs-japan.co.jp/en/products/1428/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/03_ris_mbsld_300.jpg",
+    "face": "https://www.taiyakan.co.jp/shop/uploads/BiQEggBAA"
+  },
+  "25:2": {
+    "wheel": "BBS RI-S",
+    "finish": "钻石银 / 银色切削边",
+    "source": "タイヤ館",
+    "product": "https://bbs-japan.co.jp/en/products/1428/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/01_ris_dssld_300.jpg",
+    "face": "https://www.taiyakan.co.jp/shop/uploads/BiQEggBAA"
+  },
+  "26:0": {
+    "wheel": "BBS RN",
+    "finish": "钻石银",
+    "source": "Wheel Enhancement",
+    "product": "https://bbs-japan.co.jp/en/products/1316/",
+    "reference": "https://s3-us-west-1.amazonaws.com/cdn.wheelenhancement.com/img/product-440x412/RN-front.jpg",
+    "face": "https://s3-us-west-1.amazonaws.com/cdn.wheelenhancement.com/img/product-440x412/RN-front.jpg"
+  },
+  "26:1": {
+    "wheel": "BBS RN",
+    "finish": "钻石黑",
+    "source": "Wheel Enhancement",
+    "product": "https://bbs-japan.co.jp/en/products/1316/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/02_rn_dbk_320.jpg",
+    "face": "https://s3-us-west-1.amazonaws.com/cdn.wheelenhancement.com/img/product-440x412/RN-front.jpg"
+  },
+  "26:2": {
+    "wheel": "BBS RN",
+    "finish": "哑光枪灰",
+    "source": "Wheel Enhancement",
+    "product": "https://bbs-japan.co.jp/en/products/1316/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/RN_MGR.jpg",
+    "face": "https://s3-us-west-1.amazonaws.com/cdn.wheelenhancement.com/img/product-440x412/RN-front.jpg"
+  },
+  "27:0": {
+    "wheel": "BBS RE-X",
+    "finish": "黑色切削",
+    "source": "みんカラ",
+    "product": "https://bbs-japan.co.jp/en/products/1586/",
+    "reference": "https://cdn.snsimg.carview.co.jp/carlife/storage/2160915/plus/5496931f72.jpg?ct=328ea4af500e",
+    "face": "https://cdn.snsimg.carview.co.jp/carlife/storage/2160915/plus/5496931f72.jpg?ct=328ea4af500e"
+  },
+  "27:1": {
+    "wheel": "BBS RE-X",
+    "finish": "哑光枪灰",
+    "source": "みんカラ",
+    "product": "https://bbs-japan.co.jp/en/products/1586/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2018/01/RE-X_color_mgr.jpg",
+    "face": "https://cdn.snsimg.carview.co.jp/carlife/storage/2160915/plus/5496931f72.jpg?ct=328ea4af500e"
+  },
+  "28:0": {
+    "wheel": "BBS FS",
+    "finish": "钻石银",
+    "source": "タイヤ館",
+    "product": "https://bbs-japan.co.jp/en/products/1422/",
+    "reference": "https://www.taiyakan.co.jp/shop/uploads/3TLahEwBAA",
+    "face": "https://www.taiyakan.co.jp/shop/uploads/3TLahEwBAA"
+  },
+  "28:1": {
+    "wheel": "BBS FS",
+    "finish": "钻石黑",
+    "source": "タイヤ館",
+    "product": "https://bbs-japan.co.jp/en/products/1422/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/02_fs_db_300.jpg",
+    "face": "https://www.taiyakan.co.jp/shop/uploads/3TLahEwBAA"
+  },
+  "28:2": {
+    "wheel": "BBS FS",
+    "finish": "哑光黑",
+    "source": "タイヤ館",
+    "product": "https://bbs-japan.co.jp/en/products/1422/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/03_fs_mb_300.jpg",
+    "face": "https://www.taiyakan.co.jp/shop/uploads/3TLahEwBAA"
+  },
+  "29:0": {
+    "wheel": "BBS RE-V",
+    "finish": "钻石银",
+    "source": "COCKPIT",
+    "product": "https://bbs-japan.co.jp/en/products/1283/",
+    "reference": "https://www.cockpit.co.jp/shop/uploads/B2g_lwBAA",
+    "face": "https://www.cockpit.co.jp/shop/uploads/B2g_lwBAA"
+  },
+  "29:1": {
+    "wheel": "BBS RE-V",
+    "finish": "钻石黑",
+    "source": "COCKPIT",
+    "product": "https://bbs-japan.co.jp/en/products/1283/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/02_rev_dbk_320.jpg",
+    "face": "https://www.cockpit.co.jp/shop/uploads/B2g_lwBAA"
+  },
+  "30:0": {
+    "wheel": "BBS RE-V7",
+    "finish": "黑色",
+    "source": "Advan Shop",
+    "product": "https://bbs-japan.co.jp/en/products/1898/",
+    "reference": "https://item-shopping.c.yimg.jp/i/n/advan-shop_re-v7037_3",
+    "face": "https://item-shopping.c.yimg.jp/i/n/advan-shop_re-v7037_3"
+  },
+  "30:1": {
+    "wheel": "BBS RE-V7",
+    "finish": "钻石银",
+    "source": "Advan Shop",
+    "product": "https://bbs-japan.co.jp/en/products/1898/",
+    "reference": "https://item-shopping.c.yimg.jp/i/n/advan-shop_re-v7078_1_d_20251013143933",
+    "face": "https://item-shopping.c.yimg.jp/i/n/advan-shop_re-v7078_1_d_20251013143933"
+  },
+  "30:2": {
+    "wheel": "BBS RE-V7",
+    "finish": "金色",
+    "source": "Advan Shop",
+    "product": "https://bbs-japan.co.jp/en/products/1898/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2021/06/GL.jpg",
+    "face": "https://item-shopping.c.yimg.jp/i/n/advan-shop_re-v7078_1_d_20251013143933"
+  },
+  "30:3": {
+    "wheel": "BBS RE-V7",
+    "finish": "钻石黑",
+    "source": "Advan Shop",
+    "product": "https://bbs-japan.co.jp/en/products/1898/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2021/06/DB.jpg",
+    "face": "https://item-shopping.c.yimg.jp/i/n/advan-shop_re-v7078_1_d_20251013143933"
+  },
+  "31:0": {
+    "wheel": "BBS RT-X",
+    "finish": "哑光枪灰 / 银色切削边",
+    "source": "COCKPIT",
+    "product": "https://bbs-japan.co.jp/en/products/2138/",
+    "reference": "https://www.cockpit.co.jp/shop/uploads/BIu6kZewBAA",
+    "face": "https://www.cockpit.co.jp/shop/uploads/BIu6kZewBAA"
+  },
+  "32:0": {
+    "wheel": "BBS RF",
+    "finish": "钻石黑",
+    "source": "COCKPIT",
+    "product": "https://bbs-japan.co.jp/en/products/1160/",
+    "reference": "https://www.cockpit.co.jp/shop/uploads/B5HLQQBAA",
+    "face": "https://www.cockpit.co.jp/shop/uploads/B5HLQQBAA"
+  },
+  "32:1": {
+    "wheel": "BBS RF",
+    "finish": "钻石银",
+    "source": "COCKPIT",
+    "product": "https://bbs-japan.co.jp/en/products/1160/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/01_rf_dsk_5h_320.jpg",
+    "face": "https://www.cockpit.co.jp/shop/uploads/B5HLQQBAA"
+  },
+  "33:0": {
+    "wheel": "BBS RE-L2",
+    "finish": "黑色切削",
+    "source": "タイヤ館",
+    "product": "https://bbs-japan.co.jp/en/products/1226/",
+    "reference": "https://www.taiyakan.co.jp/shop/uploads/BIAjjD5gCAA",
+    "face": "https://www.taiyakan.co.jp/shop/uploads/BIAjjD5gCAA"
+  },
+  "33:1": {
+    "wheel": "BBS RE-L2",
+    "finish": "钻石银",
+    "source": "タイヤ館",
+    "product": "https://bbs-japan.co.jp/en/products/1226/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/01_rel2_dsk_5h_r_320.jpg",
+    "face": "https://www.taiyakan.co.jp/shop/uploads/BIAjjD5gCAA"
+  },
+  "33:2": {
+    "wheel": "BBS RE-L2",
+    "finish": "钻石黑",
+    "source": "タイヤ館",
+    "product": "https://bbs-japan.co.jp/en/products/1226/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/02_rel2_dbk_5h_r_320.jpg",
+    "face": "https://www.taiyakan.co.jp/shop/uploads/BIAjjD5gCAA"
+  },
+  "34:0": {
+    "wheel": "BBS RP",
+    "finish": "钻石银",
+    "source": "COCKPIT",
+    "product": "https://bbs-japan.co.jp/en/products/1174/",
+    "reference": "https://www.cockpit.co.jp/shop/uploads/7CImMKwCAA",
+    "face": "https://www.cockpit.co.jp/shop/uploads/7CImMKwCAA"
+  },
+  "34:1": {
+    "wheel": "BBS RP",
+    "finish": "钻石黑",
+    "source": "COCKPIT",
+    "product": "https://bbs-japan.co.jp/en/products/1174/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/03_rp_dbk_320.jpg",
+    "face": "https://www.cockpit.co.jp/shop/uploads/7CImMKwCAA"
+  },
+  "34:2": {
+    "wheel": "BBS RP",
+    "finish": "金色",
+    "source": "COCKPIT",
+    "product": "https://bbs-japan.co.jp/en/products/1174/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/02_rp_gk_320.jpg",
+    "face": "https://www.cockpit.co.jp/shop/uploads/7CImMKwCAA"
+  },
+  "35:0": {
+    "wheel": "BBS RS-GT",
+    "finish": "钻石银 / 银色切削边",
+    "source": "All Design",
+    "product": "https://bbs-japan.co.jp/en/products/1253/",
+    "reference": "https://alldesign.es/wp-content/uploads/2013/08/Llantas-BBS-RS-GT-Forjada-Plata-Diamante-Pulido-02.jpg",
+    "face": "https://alldesign.es/wp-content/uploads/2013/08/Llantas-BBS-RS-GT-Forjada-Plata-Diamante-Pulido-02.jpg"
+  },
+  "35:1": {
+    "wheel": "BBS RS-GT",
+    "finish": "金色 / 银色切削边",
+    "source": "All Design",
+    "product": "https://bbs-japan.co.jp/en/products/1253/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/03_rsgt903_gp320.jpg",
+    "face": "https://alldesign.es/wp-content/uploads/2013/08/Llantas-BBS-RS-GT-Forjada-Plata-Diamante-Pulido-02.jpg"
+  },
+  "35:2": {
+    "wheel": "BBS RS-GT",
+    "finish": "钻石黑 / 银色切削边",
+    "source": "All Design",
+    "product": "https://bbs-japan.co.jp/en/products/1253/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/02_rsgt903_dbkp320.jpg",
+    "face": "https://alldesign.es/wp-content/uploads/2013/08/Llantas-BBS-RS-GT-Forjada-Plata-Diamante-Pulido-02.jpg"
+  },
+  "36:0": {
+    "wheel": "BBS RG-R",
+    "finish": "钻石黑",
+    "source": "Yahoo! JAPAN",
+    "product": "https://bbs-japan.co.jp/en/products/1266/",
+    "reference": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0305/users/dbf2568cb8379ddfbff3be8fd2bee86e8739f7ef/i-img1200x1200-1653112500cfc0h8218647.jpg",
+    "face": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0305/users/dbf2568cb8379ddfbff3be8fd2bee86e8739f7ef/i-img1200x1200-1653112500cfc0h8218647.jpg"
+  },
+  "36:1": {
+    "wheel": "BBS RG-R",
+    "finish": "钻石银",
+    "source": "Yahoo! JAPAN",
+    "product": "https://bbs-japan.co.jp/en/products/1266/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/01_rgr708_dsk320.jpg",
+    "face": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0305/users/dbf2568cb8379ddfbff3be8fd2bee86e8739f7ef/i-img1200x1200-1653112500cfc0h8218647.jpg"
+  },
+  "36:2": {
+    "wheel": "BBS RG-R",
+    "finish": "亮黑 / 切削亮边",
+    "source": "Yahoo! JAPAN",
+    "product": "https://bbs-japan.co.jp/en/products/1266/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/03_rgr_bp_black_320.jpg",
+    "face": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0305/users/dbf2568cb8379ddfbff3be8fd2bee86e8739f7ef/i-img1200x1200-1653112500cfc0h8218647.jpg"
+  },
+  "36:3": {
+    "wheel": "BBS RG-R",
+    "finish": "金色 / 切削亮边",
+    "source": "Yahoo! JAPAN",
+    "product": "https://bbs-japan.co.jp/en/products/1266/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/05_rgr704_gp320.jpg",
+    "face": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0305/users/dbf2568cb8379ddfbff3be8fd2bee86e8739f7ef/i-img1200x1200-1653112500cfc0h8218647.jpg"
+  },
+  "37:0": {
+    "wheel": "BBS RG-F",
+    "finish": "金色",
+    "source": "太平タイヤ",
+    "product": "https://bbs-japan.co.jp/en/products/1241/",
+    "reference": "https://www.taihei-tire.co.jp/image/A/0/A052607390/A052607390_21.jpg",
+    "face": "https://www.taihei-tire.co.jp/image/A/0/A052607390/A052607390_21.jpg"
+  },
+  "37:1": {
+    "wheel": "BBS RG-F",
+    "finish": "银色",
+    "source": "太平タイヤ",
+    "product": "https://bbs-japan.co.jp/en/products/1241/",
+    "reference": "https://bbs-japan.co.jp/en/wp-content/uploads/sites/2/2016/10/01_rgf368_sk320.jpg",
+    "face": "https://www.taihei-tire.co.jp/image/A/0/A052607390/A052607390_21.jpg"
+  },
+  "38:0": {
+    "wheel": "HRE 309M",
+    "finish": "银色",
+    "source": "AutoTalent",
+    "product": "https://www.hrewheels.com/wheels/classic-series/309m",
+    "reference": "https://autotalent.com/cdn/shop/products/HRE309M-Car1.jpg?v=1584113990",
+    "face": "https://autotalent.com/cdn/shop/products/HRE309M-Car1.jpg?v=1584113990"
+  },
+  "39:0": {
+    "wheel": "HRE FF04",
+    "finish": "液态银",
+    "source": "ModBargains",
+    "product": "https://www.hrewheels.com/wheels/hre-flowform/ff04",
+    "reference": "https://cdn11.bigcommerce.com/s-ldaxybx767/images/stencil/1280x1280/products/33686/159072/_1500563147__21523.1583265947.jpg?c=3",
+    "face": "https://cdn11.bigcommerce.com/s-ldaxybx767/images/stencil/1280x1280/products/33686/159072/_1500563147__21523.1583265947.jpg?c=3"
+  },
+  "39:1": {
+    "wheel": "HRE FF04",
+    "finish": "沥青黑",
+    "source": "Permaisuri",
+    "product": "https://www.hrewheels.com/wheels/hre-flowform/ff04",
+    "reference": "https://s3-ap-southeast-1.amazonaws.com/permaisuriban/img/20181112/product/520-FF04_Tarmac_19_2.jpg",
+    "face": "https://s3-ap-southeast-1.amazonaws.com/permaisuriban/img/20181112/product/520-FF04_Tarmac_19_2.jpg"
+  },
+  "40:0": {
+    "wheel": "HRE P204",
+    "finish": "石墨灰",
+    "source": "Permaisuri",
+    "product": "https://www.hrewheels.com/wheels/series-p2/p204",
+    "reference": "https://s3-ap-southeast-1.amazonaws.com/permaisuriban/img/20181226/product/520-P204_2.jpg",
+    "face": "https://s3-ap-southeast-1.amazonaws.com/permaisuriban/img/20181226/product/520-P204_2.jpg"
+  },
+  "41:0": {
+    "wheel": "HRE 501",
+    "finish": "金色 / 抛光边",
+    "source": "Butler Tire",
+    "product": "https://www.hrewheels.com/wheels/vintage-series/501",
+    "reference": "https://www.butlertire.com/images/products/Wheels/HRE/HRE_501_Wheels/HRE_501_Wheels_184_9173_large.png",
+    "face": "https://www.butlertire.com/images/products/Wheels/HRE/HRE_501_Wheels/HRE_501_Wheels_184_9173_large.png"
+  },
+  "42:0": {
+    "wheel": "HRE 505",
+    "finish": "银色 / 抛光边",
+    "source": "Butler Tire",
+    "product": "https://www.hrewheels.com/wheels/vintage-series/505",
+    "reference": "https://www.butlertire.com/images/products/Wheels/HRE/HRE_505_Wheels/HRE_505_Wheels_185_9175_large.png",
+    "face": "https://www.butlertire.com/images/products/Wheels/HRE/HRE_505_Wheels/HRE_505_Wheels_185_9175_large.png"
+  },
+  "43:0": {
+    "wheel": "HRE P200",
+    "finish": "石墨灰",
+    "source": "Wheels Performance",
+    "product": "https://www.hrewheels.com/wheels/series-p2/p200",
+    "reference": "https://s.turbifycdn.com/aah/wheelsperformancecom/bmw-m4-gts-hre-p200-49.gif",
+    "face": "https://s.turbifycdn.com/aah/wheelsperformancecom/bmw-m4-gts-hre-p200-49.gif"
+  },
+  "44:0": {
+    "wheel": "HRE S111SC",
+    "finish": "拉丝银",
+    "source": "HRE",
+    "product": "https://www.hrewheels.com/wheels/series-s1sc/s111sc",
+    "reference": "https://s3.amazonaws.com/cdn.hrewheels.com/img/gallery-1010x673/376a40e1f33062ec4b75424326e6e93d.jpg",
+    "face": "https://s3-ap-southeast-1.amazonaws.com/permaisuriban/img/20250115/product/520-S111SC__Frozen_Champagne_21_2.jpg"
+  },
+  "44:1": {
+    "wheel": "HRE S111SC",
+    "finish": "香槟金 / 深灰外圈",
+    "source": "HRE",
+    "product": "https://www.hrewheels.com/wheels/series-s1sc/s111sc",
+    "reference": "https://s3.amazonaws.com/cdn.hrewheels.com/img/wheel-original/1572989491923b10e1f0b50b5a26a73fa07a122535.png",
+    "face": "https://s3-ap-southeast-1.amazonaws.com/permaisuriban/img/20250115/product/520-S111SC__Frozen_Champagne_21_2.jpg"
+  },
+  "44:2": {
+    "wheel": "HRE S111SC",
+    "finish": "哑光香槟金 / 银色外圈",
+    "source": "Permaisuri",
+    "product": "https://www.hrewheels.com/wheels/series-s1sc/s111sc",
+    "reference": "https://s3-ap-southeast-1.amazonaws.com/permaisuriban/img/20250115/product/520-S111SC__Frozen_Champagne_21_2.jpg",
+    "face": "https://s3-ap-southeast-1.amazonaws.com/permaisuriban/img/20250115/product/520-S111SC__Frozen_Champagne_21_2.jpg"
+  },
+  "45:0": {
+    "wheel": "HRE P111SC",
+    "finish": "拉丝古铜",
+    "source": "HRE",
+    "product": "https://www.hrewheels.com/wheels/series-p1sc/p111sc",
+    "reference": "https://s3.amazonaws.com/cdn.hrewheels.com/img/gallery-1010x673/2692bc4ed157e1ab0594955ff1ea1f37.jpg",
+    "face": "https://s3.amazonaws.com/cdn.hrewheels.com/img/gallery-1010x673/7756e0b75073ed3b44686f46e267be5a.jpg"
+  },
+  "45:1": {
+    "wheel": "HRE P111SC",
+    "finish": "哑光钛灰",
+    "source": "HRE",
+    "product": "https://www.hrewheels.com/wheels/series-p1sc/p111sc",
+    "reference": "https://s3.amazonaws.com/cdn.hrewheels.com/img/wheel-original/154956217795cca45ffad61ff5335a543904857e85.png",
+    "face": "https://s3.amazonaws.com/cdn.hrewheels.com/img/gallery-1010x673/7756e0b75073ed3b44686f46e267be5a.jpg"
+  },
+  "45:2": {
+    "wheel": "HRE P111SC",
+    "finish": "拉丝香槟金",
+    "source": "HRE",
+    "product": "https://www.hrewheels.com/wheels/series-p1sc/p111sc",
+    "reference": "https://s3.amazonaws.com/cdn.hrewheels.com/img/gallery-1010x673/7756e0b75073ed3b44686f46e267be5a.jpg",
+    "face": "https://s3.amazonaws.com/cdn.hrewheels.com/img/gallery-1010x673/7756e0b75073ed3b44686f46e267be5a.jpg"
+  },
+  "46:0": {
+    "wheel": "HRE 501M",
+    "finish": "香槟金",
+    "source": "AutoTalent",
+    "product": "https://www.hrewheels.com/wheels/vintage-series/501m",
+    "reference": "https://autotalent.com/cdn/shop/products/HRE501M-Car2.jpg?v=1584109939",
+    "face": "https://autotalent.com/cdn/shop/products/HRE501M-Car2.jpg?v=1584109939"
+  },
+  "50:0": {
+    "wheel": "WF CF.3-FF R",
+    "finish": "亮钢灰",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-cf3-ff-gloss-steel_2",
+    "reference": "https://wheelforce.de/media/image/product/1913/lg/wf-cf3-ff-gloss-steel_2.jpg",
+    "face": "https://wheelforce.de/media/image/product/7328/lg/wf-cf3-ff-rhodium_2~5.jpg"
+  },
+  "50:1": {
+    "wheel": "WF CF.3-FF R",
+    "finish": "深黑",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-cf3-ff-deep-black_10",
+    "reference": "https://wheelforce.de/media/image/product/1924/lg/wf-cf3-ff-deep-black_10.jpg",
+    "face": "https://wheelforce.de/media/image/product/7328/lg/wf-cf3-ff-rhodium_2~5.jpg"
+  },
+  "50:2": {
+    "wheel": "WF CF.3-FF R",
+    "finish": "缎面古铜",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-cf3-ff-satin-bronze_18",
+    "reference": "https://wheelforce.de/media/image/product/1937/lg/wf-cf3-ff-satin-bronze_18.jpg",
+    "face": "https://wheelforce.de/media/image/product/7328/lg/wf-cf3-ff-rhodium_2~5.jpg"
+  },
+  "50:3": {
+    "wheel": "WF CF.3-FF R",
+    "finish": "铑银",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-cf3-ff-rhodium_2",
+    "reference": "https://wheelforce.de/media/image/product/7328/lg/wf-cf3-ff-rhodium_2~5.jpg",
+    "face": "https://wheelforce.de/media/image/product/7328/lg/wf-cf3-ff-rhodium_2~5.jpg"
+  },
+  "50:4": {
+    "wheel": "WF CF.3-FF R",
+    "finish": "钢琴黑",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-cf3-ff-piano-black_1",
+    "reference": "https://wheelforce.de/media/image/product/7375/lg/wf-cf3-ff-piano-black_1.jpg",
+    "face": "https://wheelforce.de/media/image/product/7328/lg/wf-cf3-ff-rhodium_2~5.jpg"
+  },
+  "51:0": {
+    "wheel": "WF CF.4-FF R",
+    "finish": "亮钢灰",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-cf4-ff-gloss-steel_10",
+    "reference": "https://wheelforce.de/media/image/product/1958/lg/wf-cf4-ff-gloss-steel_10~2.jpg",
+    "face": "https://wheelforce.de/media/image/product/1958/lg/wf-cf4-ff-gloss-steel_10~2.jpg"
+  },
+  "51:1": {
+    "wheel": "WF CF.4-FF R",
+    "finish": "深黑",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-cf4-ff-deep-black_12",
+    "reference": "https://wheelforce.de/media/image/product/1960/lg/wf-cf4-ff-deep-black_12~2.jpg",
+    "face": "https://wheelforce.de/media/image/product/1960/lg/wf-cf4-ff-deep-black_12~2.jpg"
+  },
+  "51:2": {
+    "wheel": "WF CF.4-FF R",
+    "finish": "缎面古铜",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-cf4-ff-satin-bronze_10",
+    "reference": "https://wheelforce.de/media/image/product/1959/lg/wf-cf4-ff-satin-bronze_10~2.jpg",
+    "face": "https://wheelforce.de/media/image/product/1959/lg/wf-cf4-ff-satin-bronze_10~2.jpg"
+  },
+  "51:3": {
+    "wheel": "WF CF.4-FF R",
+    "finish": "浅金",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-cf4-ff-20x105-et14-5/112-light-gold",
+    "reference": "https://wheelforce.de/media/image/product/7280/lg/wf-cf4-ff-20x105-et14-5-112-light-gold~2.jpg",
+    "face": "https://wheelforce.de/media/image/product/7280/lg/wf-cf4-ff-20x105-et14-5-112-light-gold~2.jpg"
+  },
+  "51:4": {
+    "wheel": "WF CF.4-FF R",
+    "finish": "铑银",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-cf4-ff-rhodium_4",
+    "reference": "https://wheelforce.de/media/image/product/7335/lg/wf-cf4-ff-rhodium_4~3.jpg",
+    "face": "https://wheelforce.de/media/image/product/7335/lg/wf-cf4-ff-rhodium_4~3.jpg"
+  },
+  "52:0": {
+    "wheel": "WF R.1-FG",
+    "finish": "冰霜银",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-r1-fg-frozen-silver_6",
+    "reference": "https://wheelforce.de/media/image/product/1983/lg/wf-r1-fg-frozen-silver_6~2.jpg",
+    "face": "https://wheelforce.de/media/image/product/1983/lg/wf-r1-fg-frozen-silver_6~2.jpg"
+  },
+  "52:1": {
+    "wheel": "WF R.1-FG",
+    "finish": "深黑",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-r1-fg-deep-black_2",
+    "reference": "https://wheelforce.de/media/image/product/1970/lg/wf-r1-fg-deep-black_2~2.jpg",
+    "face": "https://wheelforce.de/media/image/product/1970/lg/wf-r1-fg-deep-black_2~2.jpg"
+  },
+  "52:2": {
+    "wheel": "WF R.1-FG",
+    "finish": "缎面古铜",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-r1-fg-satin-bronze_4",
+    "reference": "https://wheelforce.de/media/image/product/1975/lg/wf-r1-fg-satin-bronze_4~2.jpg",
+    "face": "https://wheelforce.de/media/image/product/1975/lg/wf-r1-fg-satin-bronze_4~2.jpg"
+  },
+  "52:3": {
+    "wheel": "WF R.1-FG",
+    "finish": "铑银",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-r1-fg-rhodium",
+    "reference": "https://wheelforce.de/media/image/product/10922/lg/wf-r1-fg-rhodium.jpg",
+    "face": "https://wheelforce.de/media/image/product/1983/lg/wf-r1-fg-frozen-silver_6~2.jpg"
+  },
+  "53:0": {
+    "wheel": "WF R.2-FG",
+    "finish": "冰霜银",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-r2-fg-frozen-silver",
+    "reference": "https://wheelforce.de/media/image/product/7074/lg/wf-r2-fg-frozen-silver~2.jpg",
+    "face": "https://wheelforce.de/media/image/product/7074/lg/wf-r2-fg-frozen-silver~2.jpg"
+  },
+  "53:1": {
+    "wheel": "WF R.2-FG",
+    "finish": "深黑",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-r2-fg-deep-black",
+    "reference": "https://wheelforce.de/media/image/product/7073/lg/wf-r2-fg-deep-black~2.jpg",
+    "face": "https://wheelforce.de/media/image/product/7073/lg/wf-r2-fg-deep-black~2.jpg"
+  },
+  "53:2": {
+    "wheel": "WF R.2-FG",
+    "finish": "浅金",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-r2-fg-light-gold_4",
+    "reference": "https://wheelforce.de/media/image/product/7084/lg/wf-r2-fg-light-gold_4~2.jpg",
+    "face": "https://wheelforce.de/media/image/product/7084/lg/wf-r2-fg-light-gold_4~2.jpg"
+  },
+  "53:3": {
+    "wheel": "WF R.2-FG",
+    "finish": "铑银",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-r2-fg-20x105-et42-5/112-rhodium",
+    "reference": "https://wheelforce.de/media/image/product/11086/lg/wf-r2-fg-20x105-et42-5-112-rhodium.jpg",
+    "face": "https://wheelforce.de/media/image/product/7074/lg/wf-r2-fg-frozen-silver~2.jpg"
+  },
+  "54:0": {
+    "wheel": "WF R.3-FG",
+    "finish": "冰霜银",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-r3-fg-frozen-silver_1",
+    "reference": "https://wheelforce.de/media/image/product/7116/lg/wf-r3-fg-frozen-silver_1~2.jpg",
+    "face": "https://wheelforce.de/media/image/product/7116/lg/wf-r3-fg-frozen-silver_1~2.jpg"
+  },
+  "54:1": {
+    "wheel": "WF R.3-FG",
+    "finish": "深黑",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-r3-fg-deep-black_2",
+    "reference": "https://wheelforce.de/media/image/product/7111/lg/wf-r3-fg-deep-black_2~3.jpg",
+    "face": "https://wheelforce.de/media/image/product/7111/lg/wf-r3-fg-deep-black_2~3.jpg"
+  },
+  "54:2": {
+    "wheel": "WF R.3-FG",
+    "finish": "浅金",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-r3-fg-light-gold",
+    "reference": "https://wheelforce.de/media/image/product/7115/lg/wf-r3-fg-light-gold~2.jpg",
+    "face": "https://wheelforce.de/media/image/product/7115/lg/wf-r3-fg-light-gold~2.jpg"
+  },
+  "54:3": {
+    "wheel": "WF R.3-FG",
+    "finish": "铑银",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-r3-fg-20x105-et42-5/112-rhodium",
+    "reference": "https://wheelforce.de/media/image/product/11087/lg/wf-r3-fg-20x105-et42-5-112-rhodium.jpg",
+    "face": "https://wheelforce.de/media/image/product/7116/lg/wf-r3-fg-frozen-silver_1~2.jpg"
+  },
+  "55:0": {
+    "wheel": "WF HE.1-FF",
+    "finish": "亮钢灰",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-he1-ff-gloss-steel_8",
+    "reference": "https://wheelforce.de/media/image/product/1882/lg/wf-he1-ff-gloss-steel_8.jpg",
+    "face": "https://wheelforce.de/media/image/product/7357/lg/wf-he1-ff-rhodium~2.jpg"
+  },
+  "55:1": {
+    "wheel": "WF HE.1-FF",
+    "finish": "深黑",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-he1-ff-deep-black_12",
+    "reference": "https://wheelforce.de/media/image/product/1887/lg/wf-he1-ff-deep-black_12.jpg",
+    "face": "https://wheelforce.de/media/image/product/7357/lg/wf-he1-ff-rhodium~2.jpg"
+  },
+  "55:2": {
+    "wheel": "WF HE.1-FF",
+    "finish": "缎面古铜",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-he1-ff-satin-bronze_8",
+    "reference": "https://wheelforce.de/media/image/product/1883/lg/wf-he1-ff-satin-bronze_8.jpg",
+    "face": "https://wheelforce.de/media/image/product/7357/lg/wf-he1-ff-rhodium~2.jpg"
+  },
+  "55:3": {
+    "wheel": "WF HE.1-FF",
+    "finish": "铑银",
+    "source": "WHEELFORCE",
+    "product": "https://wheelforce.de/wf-he1-ff-rhodium",
+    "reference": "https://wheelforce.de/media/image/product/7357/lg/wf-he1-ff-rhodium~2.jpg",
+    "face": "https://wheelforce.de/media/image/product/7357/lg/wf-he1-ff-rhodium~2.jpg"
+  },
+  "6:0": {
+    "wheel": "BMW M 930 M",
+    "finish": "亮黑色",
+    "source": "BMW M 产品资料",
+    "product": "https://www.bmw.com.cn/content/dam/bmw/marketCN/common/all-models/specsheet-pdf/spec/2024/20240828/G87_%E6%96%B0BMW%20M2%E5%8F%8C%E9%97%A8%E8%BD%BF%E8%B7%91%E8%BD%A6_0824_%E7%BD%91%E9%A1%B5%E7%89%88.pdf.asset.1724906966757.pdf#page=8",
+    "reference": "https://www.bmw.com.cn/content/dam/bmw/marketCN/common/all-models/specsheet-pdf/spec/2024/20240828/G87_%E6%96%B0BMW%20M2%E5%8F%8C%E9%97%A8%E8%BD%BF%E8%B7%91%E8%BD%A6_0824_%E7%BD%91%E9%A1%B5%E7%89%88.pdf.asset.1724906966757.pdf#page=8",
+    "face": "https://www.or24.de/media/08/64/19/1782797402/46233-930-m-doppelspeiche-original-bmw-m2-m3-m4-felgen-19-20-zoll-g87-g80-g81-g82-g83-sommerraeder-styling-930-m-7882869-7882870-schwarz-glanz_37333c6.jpg?ts=1782797402"
+  },
+  "6:1": {
+    "wheel": "BMW M 930 M",
+    "finish": "黑银双色",
+    "source": "BMW M 产品资料",
+    "product": "https://www.bmw.com.cn/content/dam/bmw/marketCN/common/all-models/specsheet-pdf/spec/2024/20240828/G87_%E6%96%B0BMW%20M2%E5%8F%8C%E9%97%A8%E8%BD%BF%E8%B7%91%E8%BD%A6_0824_%E7%BD%91%E9%A1%B5%E7%89%88.pdf.asset.1724906966757.pdf#page=8",
+    "reference": "https://www.bmw.com.cn/content/dam/bmw/marketCN/common/all-models/specsheet-pdf/spec/2024/20240828/G87_%E6%96%B0BMW%20M2%E5%8F%8C%E9%97%A8%E8%BD%BF%E8%B7%91%E8%BD%A6_0824_%E7%BD%91%E9%A1%B5%E7%89%88.pdf.asset.1724906966757.pdf#page=8",
+    "face": "https://www.or24.de/media/31/6f/88/1778063866/46526-930-m-doppelspeiche-original-bmw-m2-m3-m4-felgen-19-20-zoll-g87-g80-g81-g82-g83-styling-930-m-7882869-7882870-schwarz-glanzgedreht_2.jpg?ts=1778063866"
+  },
+  "6:2": {
+    "wheel": "BMW M 930 M",
+    "finish": "亮银色",
+    "source": "BMW M 产品资料",
+    "product": "https://www.bmw.com.cn/content/dam/bmw/marketCN/common/all-models/specsheet-pdf/spec/2024/20240828/G87_%E6%96%B0BMW%20M2%E5%8F%8C%E9%97%A8%E8%BD%BF%E8%B7%91%E8%BD%A6_0824_%E7%BD%91%E9%A1%B5%E7%89%88.pdf.asset.1724906966757.pdf#page=8",
+    "reference": "https://www.bmw.com.cn/content/dam/bmw/marketCN/common/all-models/specsheet-pdf/spec/2024/20240828/G87_%E6%96%B0BMW%20M2%E5%8F%8C%E9%97%A8%E8%BD%BF%E8%B7%91%E8%BD%A6_0824_%E7%BD%91%E9%A1%B5%E7%89%88.pdf.asset.1724906966757.pdf#page=8",
+    "face": "https://bmw.scene7.com/is/image/BMW/BMW_MY26_M2_g87_exterior_light-alloy-wheels_fb_Retouched?hei=2560&wid=3840"
+  },
+  "396:0": {
+    "wheel": "Porsche Cayman",
+    "finish": "银色",
+    "source": "保时捷 981 · 396",
+    "product": "https://autocatalogarchive.com/wp-content/uploads/2019/10/Porsche-Cayman-2014-UK.pdf#page=26"
+  },
+  "395:0": {
+    "wheel": "Porsche Boxster",
+    "finish": "亮银",
+    "source": "保时捷 981 · 395",
+    "product": "https://www.or24.de/en/porsche/oem-porsche-boxster-cayman-981-rims-18-inch-98136212005-98136212205-silver-glossy/a-42327/"
+  },
+  "406:0": {
+    "wheel": "Porsche Cayman S",
+    "finish": "银色",
+    "source": "保时捷 981 · 406",
+    "product": "https://rennlist.com/forums/market/1479189"
+  },
+  "400:0": {
+    "wheel": "Porsche Boxster S",
+    "finish": "银色",
+    "source": "保时捷 981 · 400",
+    "product": "https://www.ebay.com/itm/204459855252"
+  },
+  "423:0": {
+    "wheel": "Porsche Carrera S",
+    "finish": "铬银",
+    "source": "保时捷 981 · 423",
+    "product": "https://www.or24.de/en/single-rims/1x-original-porsche-20-inch-981-carrera-s-iii-wheel-rim-8j-x20-et-57-98136216012/a-40667/"
+  },
+  "427:0": {
+    "wheel": "Porsche Carrera Classic",
+    "finish": "切削双色",
+    "source": "保时捷 981 · 427",
+    "product": "https://www.or24.de/en/porsche/oem-porsche-boxster-cayman-981-20inch-718-summer-wheels-98136216014-98136216314-carrera-s-iii-rim-black-front-diamond-cut/a-48970/"
+  },
+  "429:0": {
+    "wheel": "Porsche 911 Turbo",
+    "finish": "切削双色",
+    "source": "保时捷 981 · 429",
+    "product": "https://www.performance-wheels.de/en/porsche-boxster-cayman/981/1x-original-porsche-20-inch-981-boxster-turbo-iii-rim-98136216006-8-5j-et57/a-3245/"
+  },
+  "980:0": {
+    "wheel": "Porsche SportTechno",
+    "finish": "切削双色",
+    "source": "保时捷 981 · XRT",
+    "product": "https://www.ebay.com/itm/255109134939"
+  },
+  "1000:0": {
+    "wheel": "BMW M 1000 M",
+    "finish": "哑光金铜色",
+    "source": "CarGym",
+    "product": "https://cargym.com/en-us/products/20-21-bmw-m3-m4-1000m-m-performance-oem-wheels",
+    "reference": "https://cdn.shopify.com/s/files/1/0566/6534/2108/products/1000M_2048x.jpg?v=1665080950"
+  },
+  "1000:1": {
+    "wheel": "BMW M 1000 M",
+    "finish": "哑光黑",
+    "source": "R44 Performance",
+    "product": "https://r44performance.com/products/genuine-bmw-m-performance-20-21-inch-1000m-alloy-wheel",
+    "reference": "https://r44performance.com/cdn/shop/products/Genuine-BMW-M-Performance-20-And-21-Inch-1000M-Matte-Black-Alloy-Wheels.jpg?v=1733831398&width=1400"
+  },
+  "825:0": {
+    "wheel": "BMW M 825 M",
+    "finish": "黑银双色",
+    "source": "R44 Performance",
+    "product": "https://r44performance.com/products/genuine-bmw-825m-alloy-wheels-diamond-cut-finish-bmw-g80-m3-g82-m4-g87-m2",
+    "reference": "https://r44performance.com/cdn/shop/files/Genuine-BMW-825M-Alloy-Wheels-Diamond-Cut.jpg?v=1733830007"
+  },
+  "825:1": {
+    "wheel": "BMW M 825 M",
+    "finish": "银色",
+    "source": "R44 Performance",
+    "product": "https://r44performance.com/products/genuine-bmw-m-performance-825m-alloy-wheels-silver",
+    "reference": "https://r44performance.com/cdn/shop/files/Genuine-BMW-MPerformance-825M-Silver-Alloy-Wheels.jpg?v=1733830069&width=1500"
+  },
+  "825:2": {
+    "wheel": "BMW M 825 M",
+    "finish": "哑光轨道灰",
+    "source": "R44 Performance",
+    "product": "https://r44performance.com/products/genuine-bmw-825m-alloy-wheels-orbit-matt-grey-diamond-cut-bmw-g80-m3-g82-m4-g87-m2",
+    "reference": "https://r44performance.com/cdn/shop/files/Genuine-BMW-825M-Alloy-Wheels-Orbit-Matt-Grey-R44Performance.jpg?v=1733830008"
+  },
+  "437:0": {
+    "wheel": "BMW M 437 M",
+    "finish": "黑银双色",
+    "source": "r44performance.com",
+    "product": "https://r44performance.com/products/genuine-bmw-437m-alloy-wheels-diamond-cut-bmw-f80-m3-f82-m4-f87-m2",
+    "reference": "https://r44performance.com/cdn/shop/files/Genuine-BMW-437M-Alloy-Wheels-Diamond-Cut.jpg?v=1733830006",
+    "face": "https://r44performance.com/cdn/shop/files/Genuine-BMW-437M-Alloy-Wheels-Diamond-Cut.jpg?v=1733830006"
+  },
+  "437:1": {
+    "wheel": "BMW M 437 M",
+    "finish": "铁灰双色",
+    "source": "r44performance.com",
+    "product": "https://r44performance.com/products/genuine-bmw-437m-alloy-wheels-ferric-grey-diamond-cut-finish-bmw-f80-m3-f82-m4-f87-m2",
+    "reference": "https://r44performance.com/cdn/shop/files/Genuine-BMW-437M-Alloy-Wheels-Diamond-Cut-Ferric-Grey.jpg?v=1733829971",
+    "face": "https://r44performance.com/cdn/shop/files/Genuine-BMW-437M-Alloy-Wheels-Diamond-Cut-Ferric-Grey.jpg?v=1733829971"
+  },
+  "513:0": {
+    "wheel": "BMW M 513 M",
+    "finish": "铁灰色",
+    "source": "werksraeder24.ch",
+    "product": "https://werksraeder24.ch/4x-BMW-Alufelgen-M3-F80-M4-F82-18-Zoll-Styling-513-M-V-Speiche/WR240009875",
+    "reference": "https://werksraeder24.b-cdn.net/media/33/87/bb/1724330192/wr240009875-4x-bmw-alufelgen-m3-f80-m4-f82-18-zoll-styling-513-m-v-speiche-560879-2.jpg?width=3000",
+    "face": "https://werksraeder24.b-cdn.net/media/33/87/bb/1724330192/wr240009875-4x-bmw-alufelgen-m3-f80-m4-f82-18-zoll-styling-513-m-v-speiche-560879-2.jpg?width=3000"
+  },
+  "666:0": {
+    "wheel": "BMW M 666 M",
+    "finish": "黑银双色",
+    "source": "r44performance.com",
+    "product": "https://r44performance.com/products/genuine-bmw-666m-alloy-wheels-diamond-cut-bmw-f80-m3-f82-m4-f87-m2",
+    "reference": "https://r44performance.com/cdn/shop/files/Genuine-BMW-666M-Alloy-Wheels-Diamond-Cut.jpg?v=1733830005&width=1400",
+    "face": "https://r44performance.com/cdn/shop/files/Genuine-BMW-666M-Alloy-Wheels-Diamond-Cut.jpg?v=1733830005&width=1400"
+  },
+  "666:1": {
+    "wheel": "BMW M 666 M",
+    "finish": "铁灰双色",
+    "source": "r44performance.com",
+    "product": "https://r44performance.com/products/genuine-bmw-666m-alloy-wheels-ferric-grey-with-diamond-cut-finish-bmw-f80-m3-f82-m4-f87-m2",
+    "reference": "https://r44performance.com/cdn/shop/files/Genuine-BMW-666M-Alloy-Wheels-Ferric-Grey.jpg?v=1733830004",
+    "face": "https://r44performance.com/cdn/shop/files/Genuine-BMW-666M-Alloy-Wheels-Ferric-Grey.jpg?v=1733830004"
+  },
+  "666:2": {
+    "wheel": "BMW M 666 M",
+    "finish": "GTS 橙银双色",
+    "source": "r44performance.com",
+    "product": "https://r44performance.com/products/genuine-bmw-666m-alloy-wheels-orange-with-diamond-cut-finish-bmw-f80-m3-f82-m4-f87-m2",
+    "reference": "https://r44performance.com/cdn/shop/files/Genuine-BMW-666M-Alloy-Wheels-Orange.jpg?v=1733830003&width=1400",
+    "face": "https://r44performance.com/cdn/shop/files/Genuine-BMW-666M-Alloy-Wheels-Orange.jpg?v=1733830003&width=1400"
+  },
+  "763:0": {
+    "wheel": "BMW M 763 M",
+    "finish": "哑光黑",
+    "source": "r44performance.com",
+    "product": "https://r44performance.com/products/genuine-bmw-763m-alloy-wheels-matt-black-bmw-f80-m3-f82-m4-f87-m2",
+    "reference": "https://r44performance.com/cdn/shop/files/Genuine-BMW-763M-Alloy-Wheels-Matt-Black.jpg?v=1733830002&width=1500",
+    "face": "https://r44performance.com/cdn/shop/files/Genuine-BMW-763M-Alloy-Wheels-Matt-Black.jpg?v=1733830002&width=1500"
+  },
+  "763:1": {
+    "wheel": "BMW M 763 M",
+    "finish": "磨砂金",
+    "source": "arnoldclarkbmwparts.com",
+    "product": "https://arnoldclarkbmwparts.com/products/genuine-bmw-f87-m2-frozen-gold-wheel-set-763m-36115a3de48",
+    "reference": "https://arnoldclarkbmwparts.com/cdn/shop/files/bmw-36108089343.jpg?v=1739379352&width=1946",
+    "face": "https://arnoldclarkbmwparts.com/cdn/shop/files/bmw-36108089343.jpg?v=1739379352&width=1946"
+  },
+  "788:0": {
+    "wheel": "BMW M 788 M",
+    "finish": "黑银双色",
+    "source": "r44performance.com",
+    "product": "https://r44performance.com/products/genuine-bmw-788m-alloy-wheels-diamond-cut-bmw-f80-m3-f82-m4-f87-m2",
+    "reference": "https://r44performance.com/cdn/shop/files/Genuine-BMW-788M-Alloy-Wheels-Diamond-Cut.jpg?v=1733829970&width=1500",
+    "face": "https://r44performance.com/cdn/shop/files/Genuine-BMW-788M-Alloy-Wheels-Diamond-Cut.jpg?v=1733829970&width=1500"
+  },
+  "788:1": {
+    "wheel": "BMW M 788 M",
+    "finish": "深灰双色",
+    "source": "r44performance.com",
+    "product": "https://r44performance.com/collections/bmw-m4-f82-f83-alloy-wheels",
+    "reference": "https://r44performance.com/cdn/shop/files/Genuine-BMW-788M-Alloy-Wheels-Jet-Black-Grey-Diamond-Cut-Face.jpg?v=1733829969&width=1500",
+    "face": "https://r44performance.com/cdn/shop/files/Genuine-BMW-788M-Alloy-Wheels-Jet-Black-Grey-Diamond-Cut-Face.jpg?v=1733829969&width=1500"
+  },
+  "824:0": {
+    "wheel": "BMW M 824 M",
+    "finish": "轨道灰",
+    "source": "bimmer.in.ua",
+    "product": "https://bimmer.in.ua/en/m3-g80/751-19-105j-et19-la-rim-bmw-m2g87-m3g80-m4g82-style-824m.html?srsltid=AfmBOoqN1xdVpR8p7nSX812O-I855REI-eqovEuh8vsU6r1gikmSTmAU",
+    "reference": "https://bimmer.in.ua/9469-large_default/19-105j-et19-la-rim-bmw-m2g87-m3g80-m4g82-style-824m.jpg",
+    "face": "https://bimmer.in.ua/9469-large_default/19-105j-et19-la-rim-bmw-m2g87-m3g80-m4g82-style-824m.jpg"
+  },
+  "826:0": {
+    "wheel": "BMW M 826 M",
+    "finish": "黑银双色",
+    "source": "rcwperformance.co.uk",
+    "product": "https://www.rcwperformance.co.uk/products/genuine-bmw-826m-alloy-wheels-diamond-cut-bmw-g80-m3-g82-m4-g87-m2",
+    "reference": "https://www.rcwperformance.co.uk/cdn/shop/files/Genuine-BMW-826M-Alloy-Wheels-Diamond-Cut.jpg?v=1759884440&width=3600",
+    "face": "https://www.rcwperformance.co.uk/cdn/shop/files/Genuine-BMW-826M-Alloy-Wheels-Diamond-Cut.jpg?v=1759884440&width=3600"
+  },
+  "826:1": {
+    "wheel": "BMW M 826 M",
+    "finish": "亮黑色",
+    "source": "r44performance.com",
+    "product": "https://r44performance.com/products/genuine-bmw-826m-alloy-wheels-jet-black-bmw-g80-m3-g82-m4-g87-m2",
+    "reference": "https://r44performance.com/cdn/shop/files/Genuine-BMW-826M-OEM-Alloy-Wheels-Jet-Black.jpg?v=1733830014",
+    "face": "https://r44performance.com/cdn/shop/files/Genuine-BMW-826M-OEM-Alloy-Wheels-Jet-Black.jpg?v=1733830014"
+  },
+  "827:0": {
+    "wheel": "BMW M 827 M",
+    "finish": "哑光黑",
+    "source": "arnoldclarkbmwparts.com",
+    "product": "https://arnoldclarkbmwparts.com/products/genuine-bmw-827m-cs-csl-wheels-matt-black-36108093841-36108093840",
+    "reference": "https://arnoldclarkbmwparts.com/cdn/shop/files/bmw-36108093840.jpg?v=1741700162",
+    "face": "https://arnoldclarkbmwparts.com/cdn/shop/files/bmw-36108093840.jpg?v=1741700162"
+  },
+  "827:1": {
+    "wheel": "BMW M 827 M",
+    "finish": "金铜色",
+    "source": "wheelcore.ru",
+    "product": "https://wheelcore.ru/catalog/bmw/827m/",
+    "reference": "https://wheelcore.ru/upload/iblock/9a4/ovvy24gf0ej1kz7bcoyxvbgzprtkypjc.jpg",
+    "face": "https://wheelcore.ru/upload/iblock/9a4/ovvy24gf0ej1kz7bcoyxvbgzprtkypjc.jpg"
+  }
+}
