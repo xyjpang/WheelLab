@@ -38,7 +38,7 @@ function lmrHardware(){
  return map
 }
 
-const fasteners=lmrHardware()
+let fasteners
 function tableFor(points){
  const table=new Uint8ClampedArray(256*3)
  for(let j=1;j<points.length;j++){
@@ -54,7 +54,7 @@ function tableFor(points){
 // lettering, hub caps, fasteners and the two independent lip finishes.
 function photoFace(image,w,f){
  const {shot}=f
- if(shot.direct)return
+ if(f.raw)return
  const lut=tableFor(shot.map)
  const {width:n,data:d}=image
  const id=w.id,s=480/n
@@ -120,7 +120,8 @@ function toneFace(image,w,f){
  if(f.shot)return photoFace(image,w,f)
  if(w.id!==0)return
  const table=lmrTables[f.face],diamondBlack=f.face==='DB'
- const {width:n,data:d}=image,scale=480/n,cap=31,hardwareMask=fasteners
+ if(!fasteners)fasteners=lmrHardware()
+ const {width:n,data:d}=image,scale=480/n,cap=31
  const limit=f.face==='GL'?181:200.8
  for(let i=0;i<n*n;i++){
    const k=i*4
@@ -130,7 +131,7 @@ function toneFace(image,w,f){
    if(rr<=cap*cap||rr>=limit*limit)continue
    const r=Math.sqrt(rr)
    let a=clamp((r-cap)/2)*clamp((limit-r)/3)
-   if(hardwareMask)a*=1-hardwareMask[Math.floor((Math.floor(i/n)+.5)*960/n)*960+Math.floor((i%n+.5)*960/n)]/255
+   a*=1-fasteners[Math.floor((Math.floor(i/n)+.5)*960/n)*960+Math.floor((i%n+.5)*960/n)]/255
    const v=Math.round(.27*d[k]+.57*d[k+1]+.16*d[k+2])
    // Metallic DB has silver glints on the ridges of the fork, unlike matte MGR.
    const glint=diamondBlack?clamp((r-103)/40)*clamp((190-r)/28)*clamp((v-72)/66):0

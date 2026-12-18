@@ -7,7 +7,7 @@ function createPage(pkg){
    if(!w||w.refPack!==pkg)return
    const items=order(w).map(i=>{
      const f=w.finishes[i]
-     return {i,name:f.name,code:f.code,source:f.source||'',paired:f.paired,method:f.mode?f.mode:f.raw?'原图配色':f.paired?'搭配预览':'参考调色',
+     return {i,name:f.name,code:f.code,source:f.source||'',paired:!!f.paired,method:f.mode?f.mode:f.raw?'原图配色':f.paired?'搭配预览':'参考调色',
        src:f.ref?'/'+pkg+'/photos/'+f.ref:'',x:f.x,y:f.y}
    })
    this.setData({name:label(w),items,selected:Number(q.finish)})

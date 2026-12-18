@@ -54,45 +54,62 @@ function ring(c,r,width,color) {
 }
 // Reuse the original frontal geometry for every color. Only native front
 // photographs can take the direct atlas route. Gallery references never enter it.
-function wheelFaces(images){
+function wheelFaces(load,valid){
   const cache=new Map()
-  const limit=3
-  return (id,fi)=>{
-    const w=getWheel(id),f=w.finishes[fi],key=id+'-'+f.code
-    if(cache.has(key))return cache.get(key)
-    const im=images.get(f.asset)
-    const direct=w.option||f.raw
-    if(direct&&!(f.shot&&f.shot.hardware)&&!fitments[id]&&!specific[f.asset])return im
-    const result=canvas(im.width)
-    const ctx=result.getContext('2d')
-    if(direct){
-      ctx.drawImage(im,0,0)
-    }else{
-      const img=pixels(im)
-      if(id===0&&f.lip==='BKBD'){
-        // The two LM-R photographs share their crop. Retain the dark inner
-        // channel and recover the polished surface from the silver lip.
-        const bright=pixels(images.get('front/bbs-lmr-7y-sld')).data
-        const {width:n,data:d}=img
-        for(let i=0;i<n*n;i++){
-          const r=Math.hypot(i%n+.5-n/2,(i/n|0)+.5-n/2)*480/n
-          if(r<=210)continue
-          const blend=cut((r-210)/6)
-          for(let c=4*i;c<4*i+3;c++)d[c]+=(bright[c]-d[c])*blend
-        }
-      }
-      toneFace(img,w,f)
-      ctx.putImageData(img,0,0)
+  const reference='front/bbs-lmr-7y-sld'
+  let plate,source,sourceKey
+  return async (s,n)=>{
+    const w=getWheel(s.wheel),f=w.finishes[s.finish]
+    if(cache.has(f)){
+      const cached=cache.get(f)
+      cache.delete(f)
+      cache.set(f,cached)
+      return cached
     }
-    installHardware(ctx,w,f,images.get('front/bbs-lmr-7y-sld'),result.width)
-    if(cache.size>=limit){
-      const oldest=cache.keys().next().value,prev=cache.get(oldest)
-      prev.width=prev.height=1
-      cache.delete(oldest)
+    const hardware=(f.shot&&f.shot.hardware)||
+      (Object.prototype.hasOwnProperty.call(specific,f.asset)?specific[f.asset]:fitments[w.id])
+    const darkLip=w.id===0&&f.lip==='BKBD'
+    if(!plate&&(hardware||darkLip||f.asset===reference)){
+      plate=await load(reference)
+      if(!valid(n))return null
     }
-    cache.set(key,result)
+    if(sourceKey!==f.asset){
+      source=f.asset===reference?plate:await load(f.asset)
+      sourceKey=f.asset
+      if(!valid(n))return null
+    }
+    const result=finishFace(source,w,f,hardware,plate,darkLip)
+    if(cache.size>=3)cache.delete(cache.keys().next().value)
+    cache.set(f,result)
     return result
   }
+}
+function finishFace(im,w,f,hardware,plate,darkLip){
+  const direct=w.option||f.raw
+  if(direct&&!hardware)return im
+  const result=canvas(im.width)
+  const ctx=result.getContext('2d')
+  if(direct){
+    ctx.drawImage(im,0,0)
+  }else{
+    const img=pixels(im)
+    if(darkLip){
+      // The two LM-R photographs share their crop. Retain the dark inner
+      // channel and recover the polished surface from the silver lip.
+      const bright=pixels(plate).data
+      const {width:n,data:d}=img
+      for(let i=0;i<n*n;i++){
+        const r=Math.hypot(i%n+.5-n/2,(i/n|0)+.5-n/2)*480/n
+        if(r<=210)continue
+        const blend=cut((r-210)/6)
+        for(let c=4*i;c<4*i+3;c++)d[c]+=(bright[c]-d[c])*blend
+      }
+    }
+    toneFace(img,w,f)
+    ctx.putImageData(img,0,0)
+  }
+  if(hardware)installHardware(ctx,hardware,plate,result.width)
+  return result
 }
 function backdrop(c,w,h,ground) {
   const bg=c.createLinearGradient(0,0,0,h)
@@ -154,9 +171,7 @@ const specific={
 // Sample dark hex heads from the installed LM-R. Rendering them on the
 // face keeps their positions identical across thumbnails, detail and export.
 const bolts=Array.from({length:5},(_,i)=>[240+46*Math.sin(i*TAU/5),240-46*Math.cos(i*TAU/5)])
-function installHardware(c,w,f,plate,width){
-  const spec=(f.shot&&f.shot.hardware)||(Object.prototype.hasOwnProperty.call(specific,f.asset)?specific[f.asset]:fitments[w.id])
-  if(!spec)return
+function installHardware(c,spec,plate,width){
   const [pitch,start,r,count=5]=spec
   const scale=plate.width/480
   c.save()
@@ -233,7 +248,7 @@ function mountedWheels(){
   const cache=new Map(),resolve=wheelResolver()
   const scratch=canvas(1),ctx=scratch.getContext('2d')
   const local=[{x:0,y:0,j:0},{x:0,y:0,j:1}]
-  return (c,layout,s,face,scale,x,y,{frame,discs,tires},width,height)=>{
+  return (c,layout,s,face,scale,x,y,{frame,discs,tires},width,height,preview)=>{
     const ratio=axleRadius(frame,layout)/144
     scale*=ratio
     const size=Math.max(2,Math.round(320*scale))
@@ -246,10 +261,12 @@ function mountedWheels(){
       return
     }
     const j=layout.j
-    const key=[s.car,s.wheel,s.finish,j,j?s.rear:s.front,size].join('/')
+    const key=[s.car,s.wheel,s.finish,j,j?s.rear:s.front,size,preview].join('/')
     let tile=cache.get(key)
-    if(!tile){
-      const res=size<=236?704:size<=396?864:1024
+    if(tile){
+      cache.delete(key)
+    }else{
+      const res=preview?size*2:detailResolution(size)
       if(scratch.width!==res){scratch.width=res;scratch.height=res}
       ctx.setTransform(1,0,0,1,0,0)
       ctx.clearRect(0,0,res,res)
@@ -257,92 +274,87 @@ function mountedWheels(){
       ctx.setTransform(res/320,0,0,res/320,res*.5,res*.5)
       wheelSet(ctx,local[j],s,face,discs,tires,res/320)
       tile=canvas(size)
-      resolve(scratch,tile)
+      if(preview){
+        // Keep the composited wheel on the canvas for the small side view.
+        const target=tile.getContext('2d')
+        target.imageSmoothingEnabled=true
+        target.imageSmoothingQuality='high'
+        target.drawImage(scratch,0,0,size,size)
+      }else{
+        resolve(scratch,tile)
+      }
       if(cache.size>=4){
         const oldest=cache.keys().next().value,prev=cache.get(oldest)
         cache.delete(oldest)
         prev.width=prev.height=1
       }
-      cache.set(key,tile)
     }
+    cache.set(key,tile)
     c.save()
     c.setTransform(1,0,0,1,0,0)
     c.drawImage(tile,left,top)
     c.restore()
   }
 }
+function detailResolution(size){
+  if(size<=236)return 704
+  return size<=396?864:1024
+}
 function createStudio(cv,screenWidth) {
   if(!wx.createOffscreenCanvas)throw Error('请升级微信或开发者工具基础库')
-  const images=new Map(),layers=new Map()
-  const mounted=mountedWheels(),rim=wheelFaces(images)
+  const mounted=mountedWheels()
   const owner=typeof cv.createImage==='function'?cv:canvas(1)
   const filesFor=(name)=>loadOne(owner,name)
   let sequence=0,disposed=false,targets=[],chain=Promise.resolve()
   const valid=n=>!disposed&&sequence===n
-  async function prepare(s,n){
-    const car=s.car,custom=car!=='g87',prefix=cars[car].bmw?'':'981/'
+  const rim=wheelFaces(filesFor,valid)
+  let prepared
+  async function prepareCar(car,n){
+    const prefix=cars[car].bmw?'':'981/'
     const brakes=['brake-front','brake-rear'].map(name=>(cars[car].brakePath||prefix)+name)
-    const base=custom?bodyAssets(car):bodyAssets(car).concat('shadow')
-    const face=getWheel(s.wheel).finishes[s.finish].asset
-    const keep=[face,'front/bbs-lmr-7y-sld']
-    if(!layers.has(car)){
-      const list=base.concat(brakes,prefix+'tires')
-      const local=new Map()
-      for(const key of list){
-        if(!valid(n))return false
-        const im=images.get(key)||await filesFor(key)
-        local.set(key,im)
-      }
-      if(!valid(n))return false
-      const body=paintBody(car,local,cars[car].paints)
-      layers.clear()
-      layers.set(car,{body,frame:geometry(car)||bmw,discs:brakes.map(k=>local.get(k)),tires:local.get(prefix+'tires')})
-      images.clear()
-      for(const key of brakes.concat(prefix+'tires',custom?[]:['shadow']))images.set(key,local.get(key))
-      local.clear()
+    const tires=prefix+'tires'
+    const list=bodyAssets(car).concat(brakes,tires)
+    if(car==='g87')list.push('shadow')
+    const local=new Map()
+    for(const key of list){
+      if(!valid(n))return
+      const im=prepared&&prepared.shared.get(key)||await filesFor(key)
+      local.set(key,im)
     }
-    for(const k of Array.from(images.keys()))if(files[k][2]==='face'&&!keep.includes(k))images.delete(k)
-    for(const key of keep){
-      if(!valid(n))return false
-      if(!images.has(key))images.set(key,await filesFor(key))
-    }
-    return valid(n)
+    if(!valid(n))return
+    const body=paintBody(car,local,cars[car].paints)
+    const shared=new Map(brakes.concat(tires).map(key=>[key,local.get(key)]))
+    prepared={car,body,shared,frame:geometry(car)||bmw,discs:brakes.map(k=>local.get(k)),
+      tires:local.get(tires),shadow:local.get('shadow')}
   }
-  function draw(el,s,view='side',format='main',zoom=0) {
+  function draw(el,s,view,exp,face) {
     let w=el.width,h=el.height
     if(!w||!h)return
     const c=el.getContext('2d')
     c.setTransform(1,0,0,1,0,0);c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high'
-    let mobile=format==='phone'||w/h<1.83
+    const mobile=!exp||w/h<1.83
     const detail=view!=='side'
-    const prepared=layers.get(s.car)
     const layer=s.wheel===825&&prepared.frame.m3?{...prepared,frame:geometry(s.car,s.wheel)}:prepared
     const {frame,body}=layer
     const {axles,width,height}=frame
     let {cx,cy}=frame
-    let scale=Math.min(w*(mobile? 0.932:.737)/width,h*.75/height)
-    if(format==='expanded')scale=Math.min(w*.934/width,h*.835/height)
-    let tx=w*.5,ty=h*.506
-    if(format==='print'||format==='mini'){
-      scale=Math.min(w*(format==='print'? 0.845:.90)/width,h*.817/height);ty=h*.5
-    }else if(mobile)ty=h*.519
+    let scale=exp?Math.min(w*.845/width,h*.817/height):Math.min(w*.932/width,h*.75/height)
+    let tx=w*.5,ty=h*(exp?0.5:0.519)
     if(detail){
       const left=view==='front',a=axles[left?0:1]
       const diameter=2*axleRadius(frame,a)
       cx=a.x;cy=a.y;scale=Math.min(h*(mobile? 0.56:.648)/diameter,w*(mobile? 0.675:.55)/diameter)
       tx=w*(mobile? 0.5:left? 0.455:.545);ty=h*(mobile? 0.525:.547)
     }
-    scale*=1+zoom
     const ground=ty+scale*(frame.ground-cy)
     backdrop(c,w,h,ground)
     c.save();c.translate(tx,ty);c.scale(scale,scale);c.translate(-cx,-cy)
     // Vertical offset effectively reduces the arch gap, keeping the contact patches fixed.
-    if(frame===bmw)c.drawImage(images.get('shadow'),0,0)
+    if(frame===bmw)c.drawImage(layer.shadow,0,0)
     else contactShadow(c,frame)
     const sprite=body(s.paint)
     const dims={g87:[2041,770],g80:[1440,499],g81:[1440,499],f87:[3000,1020],f82:[3000,1020],f80:[2048,665],g82:[2048,626],cayman:[1868,590],boxster:[2068,690]}[s.car]
     c.drawImage(sprite,0,s.drop*(frame===bmw? 0.396:frame.inch/25.4),dims[0],dims[1])
-    const face=rim(s.wheel,s.finish)
     const targets=[]
     for(const l of axles){
       const x=tx+(l.x-cx)*scale,y=ty+(l.y-cy)*scale
@@ -370,7 +382,7 @@ function createStudio(cv,screenWidth) {
         c.arc(l.x,l.y+s.drop*frame.inch/25.4,radius,Math.PI,TAU)
         c.lineTo(l.x+radius,frame.ground+6);c.lineTo(l.x-radius,frame.ground+6);c.clip()
       }
-      mounted(c,l,s,face,scale,x,y,layer,w,h)
+      mounted(c,l,s,face,scale,x,y,layer,w,h,!exp&&!detail)
       if(frame.m3||(frame!==bmw&&s.drop))c.restore()
       targets.push({x,y,r:(axleRadius(frame,l)+2)*scale,view:l.j?'rear':'front'})
     }
@@ -378,14 +390,18 @@ function createStudio(cv,screenWidth) {
     return targets
   }
   async function paint(s,view,mode,n){
-    if(!valid(n)||!await prepare(s,n)||!valid(n))return false
+    if(!valid(n))return false
+    if(!prepared||prepared.car!==s.car)await prepareCar(s.car,n)
+    if(!valid(n))return false
+    const face=await rim(s,n)
+    if(!valid(n))return false
     const detail=view!=='side',exp=!!mode
     const mainW=Math.min(1650,Math.max(900,Math.floor((screenWidth||390)*3)))
     const w=!exp?mainW:mode==='hd'?(detail?2400:3840):(detail?1600:2040)
     const h=!exp?Math.round(mainW*353/750):mode==='hd'?(detail?1680:1800):(detail?1120:960)
     if(cv.width!==w)cv.width=w
     if(cv.height!==h)cv.height=h
-    const points=draw(cv,s,view,exp?'print':'phone')
+    const points=draw(cv,s,view,exp,face)
     if(!exp)targets=points
     return true
   }
@@ -400,7 +416,7 @@ function createStudio(cv,screenWidth) {
       const wheel=targets.find(a=>Math.hypot(a.x-x*cv.width,a.y-y*cv.height)<=Math.max(64,a.r))
       return wheel?(view==='side'?wheel.view:'side'):null
     },
-    dispose(){disposed=true;sequence++;images.clear();layers.clear();targets=[]}
+    dispose(){disposed=true;sequence++;prepared=null;targets=[]}
   }
 }
 module.exports={createStudio}

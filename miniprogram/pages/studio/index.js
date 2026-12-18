@@ -71,19 +71,38 @@ Page({
   }catch(e){if(this._alive&&job===this._job)this.problem(e)}
  },
  sync(config,tab,view,brandIndex,shared=false){
-  const id=encode(config),detail=describe(config),savedList=this._saved.map(describe)
-  const carIndex=models.indexOf(config.car),brands=brandsFor(config.car)
+  const d=this.data,id=encode(config),changed=d.detail.id!==id
+  const carChanged=d.config.car!==config.car
+  const brands=carChanged?brandsFor(config.car):d.brands
   if(!brands[brandIndex])brandIndex=0
-  const query=tab==='paint'&&this.data.config.car===config.car?this.data.query:''
+  const query=tab==='paint'&&!carChanged?d.query:''
+  const patch={tab,view,brandIndex,query}
+  if(carChanged){
+    patch.carIndex=models.indexOf(config.car)
+    patch.brands=brands
+  }
+  if(changed){
+    patch.config=config
+    patch.detail=describe(config)
+  }
+  // Saving and removing are the only operations that change the preset list.
+  if(this._saved.length!==d.savedList.length)patch.savedList=this._saved.map(describe)
+  patch.isSaved=(patch.savedList||d.savedList).some(s=>s.id===id)
+
+  const previous=this._history[config.wheel]
+  const lastFinish=previous===undefined?(byId(config.wheel).defaultFinish||0):previous
+  const refreshWheels=this._history[d.config.wheel]===undefined||lastFinish!==config.finish
   this._history[config.wheel]=config.finish
-  const items=options(tab,config,brands[brandIndex],this._history,query)
-  let selected=config[tab]
-  if(selected===undefined)selected=-1
-  const pos=items.findIndex(t=>t.id===selected)
-  const anchor=items.length?'opt-'+tab+'-'+items[Math.max(0,pos-1)].id:''
-  const changed=encode(this.data.config)!==id,dirty=changed||this.data.view!==view
-  this.setData({config,tab,view,carIndex,brands,brandIndex,query,items,selected,anchor,detail,savedList,
-    isSaved:savedList.some(s=>s.id===id)})
+  if(carChanged||tab!==d.tab||brandIndex!==d.brandIndex||
+     (tab==='wheel'&&refreshWheels)||(tab==='finish'&&config.wheel!==d.config.wheel)){
+    patch.items=options(tab,config,brands[brandIndex],this._history,query)
+  }
+  const items=patch.items||d.items
+  patch.selected=config[tab]===undefined?-1:config[tab]
+  const pos=items.findIndex(item=>item.id===patch.selected)
+  patch.anchor=items.length?'opt-'+tab+'-'+items[Math.max(0,pos-1)].id:''
+  const dirty=changed||d.view!==view
+  this.setData(patch)
   if(changed&&!shared){write(LAST,id);write(PREFIX+config.car,id)}
   if(dirty)this.render()
  },

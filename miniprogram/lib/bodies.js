@@ -60,15 +60,6 @@ const bodyAssets=id=>{
   return [name,name+'-light']
 }
 
-const metals=new Set(('C7R C4P 475 C68 C31 C4W C3G W14 C16 C33 C1X A75 B39 C1D B68 B67 B50 A29 A96 B51 C3Z '+
-  'A39 A31 A32 A43 430 P7V A53 440').split(' '))
-function paintType(p){
-  if(p.matte||/frozen|matte/i.test(p.en))return 'satin'
-  if(/pearl/i.test(p.en)||p.code==='P28'||p.code==='P6M')return 'pearl'
-  return /metallic/i.test(p.en)||metals.has(p.code)?'metal':'solid'
-}
-const paintLabel=p=>({satin:'哑光漆',metal:'金属漆',pearl:'珠光漆',solid:'亮光纯色漆'})[paintType(p)]
-
 // Match the centre of the door on each plate without lifting black shut lines
 // or clipping white trim. These offsets operate in light-map units.
 const bias={g80:4,g81:4,g82:2,g87:4,f80:4,f82:0,f87:6,cayman:-2,boxster:8}
@@ -168,6 +159,23 @@ function jointMask(id,width,height,pos,fields){
   return {shadow,lip}
 }
 
+function panelTexture(pos,width){
+  const texture=new Int8Array(pos.length)
+  for(let j=0;j<pos.length;j++){
+    const o=pos[j]
+    // Fixed grain in panel space prevents shimmer when zooming, saving or exporting.
+    let h=Math.imul((o>>>2)^0x19dcde,0x7feb352d)
+    h=Math.imul(h^(h>>>16),0x846ca68b)
+    const pixel=o>>>2
+    const cell=((pixel%width)>>>1)+((pixel/width)>>>1)*width
+    let seed=Math.imul(cell^0x2a9d81,0x7feb352d)
+    seed=Math.imul(seed^(seed>>>16),0x846ca68b)
+    const grain=((h>>>24)-128)*.48+((seed>>>24)-128)*.34
+    texture[j]=Math.min(127,grain+((h&255)>245?69:-2.8))
+  }
+  return texture
+}
+
 // Per-texel light maps are compiled from each model's own photograph.
 // Indexing just the paintable area leaves badges, optics, tyres and glass alone.
 function paintBody(id,images,paints){
@@ -184,30 +192,22 @@ function paintBody(id,images,paints){
   let count=0
   for(let i=3;i<light.length;i+=4)if(light[i]&&out[i])count++
   const pos=new Uint32Array(count),fields=new Uint8Array(count*4)
-  const edge=new Uint8Array(count*3),texture=new Int8Array(count)
+  const edge=new Uint8Array(count*3)
   for(let o=0,j=0;o<out.length;o+=4){
     if(!light[o+3]||!out[o+3])continue
     pos[j]=o
     const a=light[o+3]/255
     for(let ch=0;ch<4;ch++)fields[j*4+ch]=light[o+ch]
     for(let ch=0;ch<3;ch++)edge[j*3+ch]=out[o+ch]*(1-a)+.5
-    // Fixed grain in panel space prevents shimmer when zooming, saving or exporting.
-    let h=Math.imul((o>>>2)^0x19dcde,0x7feb352d)
-    h=Math.imul(h^(h>>>16),0x846ca68b)
-    const pixel=o>>>2
-    const cell=((pixel%width)>>>1)+((pixel/width)>>>1)*width
-    let seed=Math.imul(cell^0x2a9d81,0x7feb352d)
-    seed=Math.imul(seed^(seed>>>16),0x846ca68b)
-    const grain=((h>>>24)-128)*.48+((seed>>>24)-128)*.34
-    texture[j]=Math.min(127,grain+((h&255)>245?69:-2.8))
     j++
   }
-  let current,joints
+  let current,joints,texture
   return index=>{
     if(index===current)return canvas
-    const paint=paints[index],kind=paintType(paint)
+    const paint=paints[index],kind=paint.type
     const {table,gloss,flakes}=response(paint,kind,id)
     const satin=kind==='satin',solid=kind==='solid',pearl=kind==='pearl'
+    if(flakes&&!texture)texture=panelTexture(pos,width)
     const seams=satin?(joints||(joints=jointMask(id,width,height,pos,fields))):null
     for(let i=0,j=0,z=0;i<count;i++,j+=4,z+=3){
       const o=pos[i],a=fields[j+3]/255
@@ -221,7 +221,7 @@ function paintBody(id,images,paints){
       const facet=Math.max(0,Math.min(1,(detail-2)/43))
       const spec=satin?0:Math.min(.975,gloss*(fields[j+2]/255+
         (solid?0:(.055*facet+.033*band)*band)))
-      const grain=flakes*texture[i]/100*Math.min(1,angle/105)*(.52+.73*band+.7*facet)
+      const grain=flakes?flakes*texture[i]/100*Math.min(1,angle/105)*(.52+.73*band+.7*facet):0
       const shift=pearl?(value-125)*.068:0
       const occlusion=seams?seams.shadow[i]/255:0
       const lift=seams?seams.lip[i]/255*Math.max(0,32-table[t+1]*.14):0
@@ -237,4 +237,4 @@ function paintBody(id,images,paints){
   }
 }
 
-module.exports={bodyAssets,geometry,paintBody,gapsFor,paintType}
+module.exports={bodyAssets,geometry,paintBody,gapsFor}
