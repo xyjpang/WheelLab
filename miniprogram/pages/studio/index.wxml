@@ -1,0 +1,127 @@
+<view class="page {{shots.length ? 'under' : ''}}">
+  <view class="bar row">
+    <picker mode="selector" range="{{carNames}}" value="{{carIndex}}" bindchange="switchCar" disabled="{{working}}">
+    <view class="row identity" aria-label="选择车型">
+      <view class="stamp"><view></view><view></view><view></view></view>
+      <text class="model">{{detail.model}}</text><text class="badge">{{detail.series}}</text><view class="down"></view>
+    </view>
+    </picker>
+    <view class="row views">
+      <view wx:for="{{views}}" wx:key="id" class="angle {{view===item.id ? 'dark' : ''}}" bindtap="switchView" data-view="{{item.id}}">{{item.name}}</view>
+    </view>
+  </view>
+  <view class="stage">
+    <canvas type="2d" id="scene" class="scene" bindtap="tapScene" aria-label="点轮毂切换特写，点车身查看大图"></canvas>
+    <view class="cover" wx:if="{{loading || error || working}}">
+      <text>{{error || (working ? '正在生成效果图' : '正在载入试装素材')}}</text>
+      <button class="small" wx:if="{{error}}" bindtap="boot">重新加载</button>
+    </view>
+  </view>
+  <view class="current row">
+    <view class="combo">
+      <view class="wheelTitle" data-tab="wheel" bindtap="switchTab">{{detail.wheel}}</view>
+      <view class="metaLine" data-tab="finish" bindtap="switchTab">{{detail.name}} <text class="arrow">›</text></view>
+    </view>
+    <view class="combo right">
+      <view class="paintName row" data-tab="paint" bindtap="switchTab"><view class="dot" style="background:{{detail.swatch}}"></view>{{detail.paint}}</view>
+      <view class="metaLine" data-tab="size" bindtap="switchTab">{{detail.size}} · {{config.drop ? '-'+config.drop+' mm' : '原厂'}}</view>
+    </view>
+  </view>
+  <view class="controls">
+    <view class="tabs row">
+      <view wx:for="{{tabs}}" wx:key="id" class="tab {{tab===item.id?'active':''}}" data-tab="{{item.id}}" bindtap="switchTab">{{item.name}}</view>
+    </view>
+    <block wx:if="{{tab==='size'}}">
+      <view class="fit">
+        <view class="row sizeRow" wx:for="{{axles}}" wx:key="id" wx:for-item="axle">
+          <text>{{axle.name}}</text>
+          <view class="row sizes">
+            <view wx:for="{{inches}}" wx:key="*this" bindtap="resizeWheel" data-axle="{{axle.id}}" data-size="{{item}}" class="sizeBtn {{config[axle.id]===item?'blue':''}}">{{item}}″</view>
+          </view>
+        </view>
+        <view class="row slideHead"><text>车身降低{{detail.suspension?" · "+detail.suspension:""}}</text><text class="link">{{config.drop}} mm</text></view>
+        <slider value="{{config.drop}}" min="0" max="35" step="5" block-size="21" activeColor="#145ef5" backgroundColor="#e3e8f1" bindchange="lower" show-value="{{false}}"/>
+        <view class="row range"><text>原厂高度</text><text>35 mm</text></view>
+        <view class="spec" wx:if="{{detail.gap}}">{{detail.gap}}</view>
+        <view class="spec" wx:if="{{detail.spec}}">{{detail.spec}}</view>
+      </view>
+    </block>
+    <block wx:elif="{{tab==='saved'}}">
+      <view class="filter row">
+        <text class="catalogLabel">我的方案 · {{savedList.length}}</text>
+        <view class="link" bindtap="exportScene" data-id="stock">与原厂轮毂对比</view>
+      </view>
+      <view class="empty" wx:if="{{!savedList.length}}">
+        <view class="emptyTitle">还没有保存搭配</view>
+        <view>点下方「保存方案」，就能与原厂或其他方案对比。</view>
+      </view>
+      <scroll-view wx:else scroll-y="{{true}}" class="savedList">
+        <view class="record" wx:for="{{savedList}}" wx:key="id">
+          <view class="row">
+            <view class="row savedLabel">
+              <view class="thumb mini"><image src="/assets/faces.jpg" class="atlas" style="left:{{item.x}}%;top:{{item.y}}%"/></view>
+              <view class="savedCopy"><view class="savedName">{{item.car}} · {{item.wheel}}</view><view>{{item.paint}}</view><view>{{item.name}}</view><view>{{item.size}} · {{item.stance}}</view></view>
+            </view>
+            <view class="muted" data-id="{{item.id}}" bindtap="remove">移除</view>
+          </view>
+          <view class="row miniActions">
+            <button class="small" data-id="{{item.id}}" bindtap="restore">{{item.id===detail.id?'当前搭配':'试装'}}</button>
+            <button class="small" wx:if="{{item.id!==detail.id}}" data-id="{{item.id}}" bindtap="exportScene">与当前对比</button>
+          </view>
+        </view>
+      </scroll-view>
+    </block>
+    <block wx:else>
+      <view class="filter row">
+        <picker wx:if="{{tab==='wheel'}}" mode="selector" range="{{brands}}" value="{{brandIndex}}" bindchange="filter">
+          <view class="picker">{{brands[brandIndex]}}<text class="caret">⌄</text></view>
+        </picker>
+        <view class="catalogLabel" wx:else>{{tab==='finish'?detail.wheel:'车身颜色'}} · {{items.length}} 款</view>
+        <view wx:if="{{tab==='paint'}}" class="row searchBox">
+          <input class="searchInput" type="text" maxlength="40" value="{{query}}" bindinput="searchPaint" confirm-type="search" placeholder="搜索色号、名称或漆面"/>
+          <view wx:if="{{query}}" class="clear" bindtap="clearSearch">×</view>
+        </view>
+        <view wx:elif="{{detail.refPack}}" class="link" bindtap="references">{{detail.single?'参考图片':'配色对比'}} <text class="arrow">›</text></view>
+        <text wx:else class="muted">正面试装预览</text>
+      </view>
+      <view wx:if="{{!items.length}}" class="empty"><view class="emptyTitle">没有匹配的车漆</view><view class="link" bindtap="clearSearch">查看本车全部颜色</view></view>
+      <scroll-view wx:else class="rail" scroll-x="{{true}}" scroll-into-view="{{anchor}}" show-scrollbar="{{false}}" enhanced="{{true}}">
+        <view class="strip">
+          <view wx:for="{{items}}" wx:key="id" id="opt-{{tab}}-{{item.id}}" data-id="{{item.id}}" class="tile {{selected===item.id?'picked':''}}" bindtap="choose">
+            <view class="check" wx:if="{{selected===item.id}}">✓</view>
+            <view class="swatch" wx:if="{{item.swatch}}" style="background:{{item.swatch}}"></view>
+            <view wx:else class="thumb {{item.edge?'compact':''}}">
+              <image class="atlas" src="/assets/faces.jpg" style="left:{{item.x}}%;top:{{item.y}}%"/>
+            </view>
+            <view class="brand">{{item.meta}}</view>
+            <view class="tileName">{{item.label}}</view>
+            <view class="edge" wx:if="{{item.edge}}">{{item.edge}}</view>
+          </view>
+        </view>
+      </scroll-view>
+    </block>
+    <view class="helper row">
+      <view bindtap="reset" class="muted">↺ 重置</view>
+      <view class="link" wx:if="{{tab==='saved'}}" bindtap="switchTab" data-tab="wheel">返回试装</view>
+      <view class="link" wx:else bindtap="switchTab" data-tab="saved">我的方案{{savedList.length ? ' ('+savedList.length+')' : ''}} <text class="arrow">›</text></view>
+    </view>
+  </view>
+  <view class="actions row">
+    <button class="action quiet" open-type="share">转发</button>
+    <button class="action quiet" bindtap="save">{{isSaved?'✓ 已保存':'保存方案'}}</button>
+    <button class="action blue" bindtap="exportScene" disabled="{{loading || working || !!error}}">导出效果图</button>
+  </view>
+  <view class="note">{{tab==='size'?'尺寸和车高仅模拟视觉比例，请另行核对安装间隙。':(detail.paired?'搭配预览使用同色盘面和另一种抛边，实际以品牌目录为准。':'点左上角换车，点轮毂看特写，点车身看大图。')}}</view>
+</view>
+<scroll-view wx:if="{{shots.length}}" class="compare" scroll-y="{{true}}">
+  <view class="row compareBar"><text>方案对比</text><view class="link" bindtap="dismiss">返回试装</view></view>
+  <view class="shot" wx:for="{{shots}}" wx:key="path">
+    <image src="{{item.path}}" mode="widthFix" show-menu-by-longpress="{{true}}" data-path="{{item.path}}" bindtap="inspect"/>
+    <view class="caption">
+      <view class="nameLine"><text class="tag">{{item.tag}}</text>{{item.info.car}} · {{item.info.wheel}} · {{item.info.paint}}</view>
+      <view>{{item.info.name}}</view>
+      <view>{{item.info.size}} · {{item.info.stance}}</view>
+    </view>
+  </view>
+  <button class="applyPair blue" bindtap="useComparison">应用第二套搭配</button>
+</scroll-view>

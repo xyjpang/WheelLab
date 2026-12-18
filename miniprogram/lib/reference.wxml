@@ -1,0 +1,24 @@
+<view class="reference">
+  <view class="title">{{name}}</view>
+  <view class="intro">{{items.length===1?'点照片放大，核对轮辐造型与表面材质。':'点照片放大，点「对比」查看两种配色的装车效果。'}}</view>
+  <view class="grid">
+    <view wx:for="{{items}}" wx:key="i" class="card {{item.i===selected?'inuse':''}}">
+      <image wx:if="{{item.src}}" class="photo" src="{{item.src}}" mode="aspectFit" lazy-load="{{true}}" data-src="{{item.src}}" bindtap="enlarge"/>
+      <view wx:else class="missing">
+        <view class="thumb"><image class="atlas" src="/assets/faces.jpg" style="left:{{item.x}}%;top:{{item.y}}%"/></view>
+      </view>
+      <view class="codes">{{item.code}} · {{item.method}}</view>
+      <view class="fname">{{item.name}}</view>
+      <view class="origin">{{item.paired?'同色轮辐 · 抛边不同':(item.source || '配色模拟 · 暂无照片')}}</view>
+      <view class="row buttons">
+      <button data-id="{{item.i}}" bindtap="choose" class="small {{item.i===selected?'':'blue'}}">{{item.i===selected?'当前配色':'试装'}}</button>
+      <button wx:if="{{item.i!==selected}}" data-id="{{item.i}}" data-action="compare" bindtap="choose" class="small">对比</button>
+      </view>
+    </view>
+  </view>
+</view>
+
+<view class="lightbox" wx:if="{{zoom}}" bindtap="closeZoom">
+  <image src="{{zoom}}" mode="aspectFit" class="zoom" show-menu-by-longpress="{{true}}"/>
+  <view class="closeZoom">轻触返回</view>
+</view>

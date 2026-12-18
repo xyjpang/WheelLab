@@ -1,0 +1,93 @@
+{
+  "pages": [
+    "pages/studio/index"
+  ],
+  "subpackages": [
+    {
+      "root": "ref1",
+      "pages": [
+        "index"
+      ]
+    },
+    {
+      "root": "ref2",
+      "pages": [
+        "index"
+      ]
+    },
+    {
+      "root": "ref3",
+      "pages": [
+        "index"
+      ]
+    },
+    {
+      "root": "data1",
+      "pages": [
+        "index"
+      ]
+    },
+    {
+      "root": "data2",
+      "pages": [
+        "index"
+      ]
+    },
+    {
+      "root": "data3",
+      "pages": [
+        "index"
+      ]
+    },
+    {
+      "root": "data4",
+      "pages": [
+        "index"
+      ]
+    },
+    {
+      "root": "data5",
+      "pages": [
+        "index"
+      ]
+    },
+    {
+      "root": "data6",
+      "pages": [
+        "index"
+      ]
+    },
+    {
+      "root": "data7",
+      "pages": [
+        "index"
+      ]
+    },
+    {
+      "root": "data8",
+      "pages": [
+        "index"
+      ]
+    },
+    {
+      "root": "data9",
+      "pages": [
+        "index"
+      ]
+    },
+    {
+      "root": "data10",
+      "pages": [
+        "index"
+      ]
+    }
+  ],
+  "window": {
+    "navigationBarTitleText": "WheelLab · 轮毂试装",
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f4f6fa"
+  },
+  "sitemapLocation": "sitemap.json",
+  "style": "v2"
+}

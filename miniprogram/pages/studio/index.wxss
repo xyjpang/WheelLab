@@ -1,0 +1,93 @@
+.page{padding-bottom:calc(22rpx + env(safe-area-inset-bottom));min-height:100vh;display:flex;flex-direction:column}
+.bar{padding:32rpx 28rpx 22rpx;background:linear-gradient(#fff,#edf0f4)}
+.identity{justify-content:flex-start}
+.stamp{display:flex;transform:skewX(-22deg);margin:0 16rpx 0 5rpx}
+.stamp view{width:10rpx;height:36rpx;margin-right:3rpx;background:#85c9fc}
+.stamp view:nth-child(2){background:#3b8cff}
+.stamp view:nth-child(3){background:#155ef6}
+.model{font-size:35rpx;letter-spacing:-1.8rpx;font-weight:800;line-height:1.15}
+.badge{margin-left:13rpx;padding:3rpx 8rpx;border:1px solid #a1acb9;border-radius:7rpx;font-size:21rpx;line-height:1.2;color:#566271;font-weight:650}
+.views{border-radius:50rpx;background:white;padding:6rpx;box-shadow:0 2rpx 11rpx rgba(20,30,60,.05)}
+.angle{font-size:24rpx;width:87rpx;text-align:center;line-height:53rpx;border-radius:40rpx;color:#626d7b}
+.dark{background:#161b23;color:white}
+.stage{height:353rpx;position:relative;overflow:hidden;background:#e7ebf0}
+.scene{width:100%;height:353rpx;display:block}
+.cover{position:absolute;top:0;left:0;width:100%;height:100%;background:#edf0f5;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#667489;font-size:26rpx}
+.cover button{margin-top:18rpx;background:#fff}
+.current{background:linear-gradient(#ccd1d9,#edf0f4);padding:20rpx 28rpx 30rpx;align-items:flex-start}
+.combo{max-width:55%}
+.right{max-width:45%;text-align:right}
+.wheelTitle,.paintName{font-size:31rpx;font-weight:700;letter-spacing:-.7rpx;line-height:42rpx}
+.paintName{font-size:27rpx;justify-content:flex-end}
+.dot{height:27rpx;width:27rpx;margin-right:10rpx;border-radius:50%;border:1rpx solid rgba(0,0,0,.11)}
+.metaLine{font-size:23rpx;color:#505c6b;line-height:35rpx;margin-top:5rpx}
+.arrow{font-size:32rpx;line-height:20rpx;vertical-align:baseline;margin-left:4rpx}
+.controls{flex:1}
+.tabs{padding:0 22rpx;border-bottom:1rpx solid #e6e9ee}
+.tab{line-height:99rpx;text-align:center;font-size:27rpx;font-weight:550;color:#626d7c;position:relative;flex:1}
+.active{color:#135ef3;font-weight:700}
+.active::after{content:"";position:absolute;bottom:0;height:5rpx;width:80rpx;left:50%;margin-left:-40rpx;background:#1761f5;border-radius:6rpx}
+.filter,.helper{height:93rpx;font-size:25rpx;padding:0 30rpx}
+.picker{padding:0 22rpx;line-height:59rpx;border-radius:14rpx;border:1rpx solid #d5dce6;font-weight:550}
+.caret{margin-left:20rpx;font-size:27rpx}
+.catalogLabel{font-weight:650;color:#414c5e}
+.rail{width:100%;white-space:nowrap}
+.strip{display:inline-flex;padding:4rpx 12rpx 7rpx 28rpx}
+.tile{display:flex;flex-shrink:0;align-items:center;justify-content:center;flex-direction:column;width:200rpx;height:282rpx;background:#f4f6fa;border:3rpx solid transparent;border-radius:22rpx;position:relative;overflow:hidden;margin-right:16rpx}
+.check{position:absolute;right:9rpx;top:9rpx;width:31rpx;height:31rpx;line-height:31rpx;border-radius:50%;background:#145ef5;color:#fff;font-size:21rpx;font-weight:bold;text-align:center;z-index:2}
+.picked{border-color:#145ef5;background:#ecf3ff}
+.picked .tileName{color:#1058dc}
+.swatch{height:118rpx;width:143rpx;margin:10rpx auto 18rpx;border-radius:23rpx;box-shadow:inset 0 0 0 1rpx rgba(0,0,0,.1),0 6rpx 12rpx rgba(34,55,74,.07)}
+.compact{width:127rpx;height:127rpx}
+.brand{text-align:center;color:#687487;font-size:21rpx;font-weight:600;line-height:27rpx;margin-top:12rpx}
+.tileName{font-size:25rpx;font-weight:650;text-align:center;margin-top:4rpx;max-width:186rpx;white-space:normal;line-height:1.18}
+.edge{font-size:21rpx;color:#515d70;line-height:30rpx}
+.helper{height:85rpx}
+.helper>view,.filter>.link,.compareBar>.link{padding:18rpx 0}
+.actions{padding:16rpx 28rpx 0;border-top:1rpx solid #edf0f5}
+.action{line-height:89rpx;font-weight:650;font-size:28rpx;border-radius:20rpx;width:284rpx}
+.quiet{background:#f0f3f8;width:225rpx}
+.quiet:first-child{width:153rpx}
+.note{font-size:22rpx;text-align:center;color:#778395;line-height:32rpx;margin:21rpx 22rpx 0}
+.fit{padding:15rpx 32rpx 0}
+.sizeRow{height:100rpx;font-weight:550}
+.sizes{background:#f2f5fa;border-radius:17rpx;padding:5rpx}
+.sizeBtn{line-height:62rpx;width:112rpx;text-align:center;font-size:27rpx;border-radius:13rpx}
+.slideHead{margin:27rpx 0 0;font-weight:550}
+.fit slider{margin:21rpx 18rpx 6rpx}
+.range{font-size:22rpx;color:#737e90}
+.empty{display:flex;flex-direction:column;align-items:center;justify-content:center;height:267rpx;font-size:24rpx;color:#778192}
+.emptyTitle{color:#253146;font-size:30rpx;font-weight:600;margin-bottom:14rpx}
+.savedList{height:455rpx;padding:0 27rpx}
+.record{background:#f4f6fa;border-radius:20rpx;padding:20rpx;margin-bottom:14rpx}
+.savedCopy,.record .muted,.caption{font-size:23rpx;color:#626e80;line-height:1.6}
+.savedName{font-size:25rpx;font-weight:650;color:#1a2330;max-width:422rpx}
+.mini{width:101rpx;height:101rpx;margin-right:22rpx}
+.miniActions{justify-content:flex-end;margin-top:14rpx}
+.miniActions .small{margin-left:16rpx;background:#fff}
+.under{position:fixed;visibility:hidden;pointer-events:none}
+.compare{background:#f2f5f9;height:100vh}
+.compareBar{padding:20rpx 30rpx;font-size:32rpx;font-weight:650}
+.compareBar .link{font-size:26rpx}
+.shot{margin:0 24rpx 22rpx;background:white;border-radius:24rpx;overflow:hidden}
+.shot:last-child{margin-bottom:calc(28rpx + env(safe-area-inset-bottom))}
+.shot image{display:block;width:100%}
+.caption{padding:17rpx 23rpx 19rpx}
+.nameLine{font-size:27rpx;font-weight:650;color:#171f2d;margin-bottom:4rpx}
+.tag{display:inline-block;font-size:21rpx;color:#1260ec;margin-right:12rpx;background:#eef4ff;padding:2rpx 10rpx;border-radius:8rpx}
+
+.applyPair{margin:12rpx 24rpx calc(28rpx + env(safe-area-inset-bottom));line-height:85rpx;border-radius:18rpx;font-weight:600}
+.compareBar{position:sticky;top:0;z-index:3;background:#f2f5f9}
+
+.identity{white-space:nowrap;padding:10rpx 0}
+.down{width:12rpx;height:12rpx;border-right:3rpx solid #4c5a70;border-bottom:3rpx solid #4c5a70;transform:rotate(45deg);margin:-5rpx 5rpx 0 16rpx}
+.searchBox{width:396rpx;background:#f2f5f9;padding:0 15rpx 0 22rpx;border-radius:14rpx}
+.searchInput{font-size:25rpx;flex:1;min-width:0;height:61rpx}
+.clear{font-size:34rpx;width:48rpx;line-height:60rpx;text-align:center;color:#687382}
+.spec{margin:12rpx 0 5rpx;font-size:24rpx;color:#526176}
+.brand,.edge{max-width:187rpx;overflow:hidden;text-overflow:ellipsis}
+.savedCopy{max-width:418rpx}
+.catalogLabel{max-width:443rpx;line-height:1.3}
+.tileName{word-break:normal;overflow-wrap:break-word}
+.dot{flex:none}
+.under{width:100%}

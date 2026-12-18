@@ -1,0 +1,17 @@
+module.exports=function(file){switch(file){
+case 'faceH-80.jpg':return require('./partfaceH-80-0')
+case 'faceH-81.jpg':return require('./partfaceH-81-0')
+case 'faceH-82.jpg':return require('./partfaceH-82-0')
+case 'faceH-83.jpg':return require('./partfaceH-83-0')
+case 'faceH-84.jpg':return require('./partfaceH-84-0')
+case 'faceH-85.jpg':return require('./partfaceH-85-0')
+case 'faceH-86.jpg':return require('./partfaceH-86-0')
+case 'faceH-87.jpg':return require('./partfaceH-87-0')
+case 'faceH-88.jpg':return require('./partfaceH-88-0')
+case 'faceH-89.jpg':return require('./partfaceH-89-0')
+case 'faceH-90.jpg':return require('./partfaceH-90-0')
+case 'faceH-91.jpg':return require('./partfaceH-91-0')
+case 'faceH-92.jpg':return require('./partfaceH-92-0')
+case 'faceH-93.jpg':return require('./partfaceH-93-0')
+case 'faceH-94.jpg':return require('./partfaceH-94-0')
+default:throw Error('未知素材 '+file)}}
